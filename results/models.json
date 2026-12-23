@@ -1,0 +1,6309 @@
+{
+  "predictions": [
+    {
+      "code": "ARE",
+      "name": "United Arab Emirates",
+      "year": 2023,
+      "actual": 6.2,
+      "flat": 5.8,
+      "linear": 5.081133333333,
+      "logistic": 14.824181236922,
+      "forest": 12.781438469455
+    },
+    {
+      "code": "ARE",
+      "name": "United Arab Emirates",
+      "year": 2024,
+      "actual": 6.5,
+      "flat": 5.8,
+      "linear": 6.09779047619,
+      "logistic": 32.714555956792,
+      "forest": 23.801661586099
+    },
+    {
+      "code": "ARE",
+      "name": "United Arab Emirates",
+      "year": 2025,
+      "actual": 9.0,
+      "flat": 5.8,
+      "linear": 7.114447619048,
+      "logistic": 57.595995385188,
+      "forest": 29.431912447737
+    },
+    {
+      "code": "ARE",
+      "name": "United Arab Emirates",
+      "year": 2026,
+      "actual": null,
+      "flat": 9.0,
+      "linear": 10.593333333333,
+      "logistic": 12.091055176088,
+      "forest": 14.029120928146
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 5.1,
+      "linear": 4.862,
+      "logistic": 9.350470964079,
+      "forest": 8.893112070011
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "year": 2024,
+      "actual": 12.0,
+      "flat": 5.1,
+      "linear": 5.744,
+      "logistic": 16.633258319802,
+      "forest": 16.762886175399
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "year": 2025,
+      "actual": 15.0,
+      "flat": 5.1,
+      "linear": 6.626,
+      "logistic": 27.845938397271,
+      "forest": 25.64854472657
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "year": 2026,
+      "actual": null,
+      "flat": 15.0,
+      "linear": 18.186666666667,
+      "logistic": 22.077886869555,
+      "forest": 19.141046408493
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "year": 2023,
+      "actual": 27.0,
+      "flat": 22.0,
+      "linear": 25.753333333333,
+      "logistic": 35.322444892317,
+      "forest": 28.527152896178
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "year": 2024,
+      "actual": 24.0,
+      "flat": 22.0,
+      "linear": 30.273333333333,
+      "logistic": 48.398296703017,
+      "forest": 45.445420442715
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "year": 2025,
+      "actual": 31.0,
+      "flat": 22.0,
+      "linear": 34.793333333333,
+      "logistic": 61.697199293205,
+      "forest": 55.776086122583
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "year": 2026,
+      "actual": null,
+      "flat": 31.0,
+      "linear": 34.7,
+      "logistic": 35.690907791495,
+      "forest": 40.161433012845
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "year": 2023,
+      "actual": 41.0,
+      "flat": 26.0,
+      "linear": 27.693333333333,
+      "logistic": 40.177021265523,
+      "forest": 35.585582364857
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "year": 2024,
+      "actual": 43.0,
+      "flat": 26.0,
+      "linear": 32.59619047619,
+      "logistic": 55.190573546893,
+      "forest": 46.869476085026
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "year": 2025,
+      "actual": 44.0,
+      "flat": 26.0,
+      "linear": 37.499047619048,
+      "logistic": 69.314032424304,
+      "forest": 59.473518320941
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "year": 2026,
+      "actual": null,
+      "flat": 44.0,
+      "linear": 56.0,
+      "logistic": 57.89405893174,
+      "forest": 49.034927761128
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "year": 2023,
+      "actual": 3.0,
+      "flat": 1.2,
+      "linear": 1.267266666667,
+      "logistic": 2.50920652875,
+      "forest": 1.808317765845
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "year": 2024,
+      "actual": 6.4,
+      "flat": 1.2,
+      "linear": 1.514723809524,
+      "logistic": 4.861990638222,
+      "forest": 2.788830991878
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "year": 2025,
+      "actual": 9.0,
+      "flat": 1.2,
+      "linear": 1.762180952381,
+      "logistic": 9.212420440377,
+      "forest": 4.247014599719
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "year": 2026,
+      "actual": null,
+      "flat": 9.0,
+      "linear": 9.690666666667,
+      "logistic": 15.691003752868,
+      "forest": 11.308881351301
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "year": 2023,
+      "actual": 13.0,
+      "flat": 9.5,
+      "linear": 9.96,
+      "logistic": 13.180937226663,
+      "forest": 20.440891119583
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "year": 2024,
+      "actual": 17.0,
+      "flat": 9.5,
+      "linear": 11.505714285714,
+      "logistic": 18.245485893924,
+      "forest": 29.657674760157
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "year": 2025,
+      "actual": 11.0,
+      "flat": 9.5,
+      "linear": 13.051428571429,
+      "logistic": 24.70232158656,
+      "forest": 40.82098437357
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "year": 2026,
+      "actual": null,
+      "flat": 11.0,
+      "linear": 17.113333333333,
+      "logistic": 17.539369315108,
+      "forest": 14.575921087246
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "year": 2023,
+      "actual": 30.0,
+      "flat": 26.0,
+      "linear": 30.846666666667,
+      "logistic": 39.633478667015,
+      "forest": 34.207245115995
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "year": 2024,
+      "actual": 28.0,
+      "flat": 26.0,
+      "linear": 36.112380952381,
+      "logistic": 52.146706289284,
+      "forest": 51.969960855081
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "year": 2025,
+      "actual": 34.0,
+      "flat": 26.0,
+      "linear": 41.378095238095,
+      "logistic": 64.396208670729,
+      "forest": 61.192657430905
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "year": 2026,
+      "actual": null,
+      "flat": 34.0,
+      "linear": 37.733333333333,
+      "logistic": 38.456075099353,
+      "forest": 43.667676605363
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "year": 2023,
+      "actual": 0.75,
+      "flat": 0.6,
+      "linear": 0.566,
+      "logistic": 0.986263693738,
+      "forest": 0.990031837052
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "year": 2024,
+      "actual": 2.1,
+      "flat": 0.6,
+      "linear": 0.662285714286,
+      "logistic": 1.674727814315,
+      "forest": 1.957560261095
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "year": 2025,
+      "actual": 4.0,
+      "flat": 0.6,
+      "linear": 0.758571428571,
+      "logistic": 2.830040030113,
+      "forest": 3.495779382469
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "year": 2026,
+      "actual": null,
+      "flat": 4.0,
+      "linear": 3.781333333333,
+      "logistic": 7.882866558111,
+      "forest": 6.173413715234
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "year": 2023,
+      "actual": 38.0,
+      "flat": 29.0,
+      "linear": 27.226666666667,
+      "logistic": 45.71362823905,
+      "forest": 35.996837190587
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "year": 2024,
+      "actual": 48.0,
+      "flat": 29.0,
+      "linear": 32.015238095238,
+      "logistic": 63.9398040453,
+      "forest": 49.595508456358
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "year": 2025,
+      "actual": 53.0,
+      "flat": 29.0,
+      "linear": 36.80380952381,
+      "logistic": 78.874574392937,
+      "forest": 62.448591793764
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "year": 2026,
+      "actual": null,
+      "flat": 53.0,
+      "linear": 65.766666666667,
+      "logistic": 68.142758329376,
+      "forest": 54.983451705702
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "year": 2023,
+      "actual": 3.6,
+      "flat": 2.2,
+      "linear": 2.303333333333,
+      "logistic": 3.664223167501,
+      "forest": 2.551951652422
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "year": 2024,
+      "actual": 7.6,
+      "flat": 2.2,
+      "linear": 2.710761904762,
+      "logistic": 5.977306570021,
+      "forest": 5.690197558999
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "year": 2025,
+      "actual": 10.0,
+      "flat": 2.2,
+      "linear": 3.11819047619,
+      "logistic": 9.604968274898,
+      "forest": 11.779810861843
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "year": 2026,
+      "actual": null,
+      "flat": 10.0,
+      "linear": 10.876666666667,
+      "logistic": 16.204137494045,
+      "forest": 13.367451032083
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "year": 2023,
+      "actual": 10.0,
+      "flat": 7.6,
+      "linear": 7.354,
+      "logistic": 13.334077760651,
+      "forest": 12.066303339064
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "year": 2024,
+      "actual": 15.0,
+      "flat": 7.6,
+      "linear": 8.701714285714,
+      "logistic": 22.691140141626,
+      "forest": 21.799535596162
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "year": 2025,
+      "actual": 17.0,
+      "flat": 7.6,
+      "linear": 10.049428571429,
+      "logistic": 35.894863594289,
+      "forest": 31.782390269526
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "year": 2026,
+      "actual": null,
+      "flat": 17.0,
+      "linear": 20.193333333333,
+      "logistic": 24.30041149785,
+      "forest": 20.159345288535
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "year": 2023,
+      "actual": 5.4,
+      "flat": 3.9,
+      "linear": 4.648666666667,
+      "logistic": 6.49697393283,
+      "forest": 7.241409565435
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "year": 2024,
+      "actual": 6.8,
+      "flat": 3.9,
+      "linear": 5.476380952381,
+      "logistic": 9.882315377299,
+      "forest": 13.530676313501
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "year": 2025,
+      "actual": 10.0,
+      "flat": 3.9,
+      "linear": 6.304095238095,
+      "logistic": 14.753309079085,
+      "forest": 18.854078965479
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "year": 2026,
+      "actual": null,
+      "flat": 10.0,
+      "linear": 10.293333333333,
+      "logistic": 12.798541780451,
+      "forest": 13.439691226149
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "year": 2023,
+      "actual": 24.0,
+      "flat": 31.0,
+      "linear": 35.933333333333,
+      "logistic": 49.00843195581,
+      "forest": 38.776656408406
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "year": 2024,
+      "actual": 20.0,
+      "flat": 31.0,
+      "linear": 42.504761904762,
+      "logistic": 64.459755582595,
+      "forest": 57.308057092177
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "year": 2025,
+      "actual": 30.0,
+      "flat": 31.0,
+      "linear": 49.07619047619,
+      "logistic": 77.389184673813,
+      "forest": 66.391278574576
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "year": 2026,
+      "actual": null,
+      "flat": 30.0,
+      "linear": 29.666666666667,
+      "logistic": 29.689842208002,
+      "forest": 36.768333922121
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "year": 2023,
+      "actual": 46.0,
+      "flat": 38.0,
+      "linear": 45.733333333333,
+      "logistic": 59.596453088092,
+      "forest": 46.113396603397
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "year": 2024,
+      "actual": 56.0,
+      "flat": 38.0,
+      "linear": 54.233333333333,
+      "logistic": 74.6053475751,
+      "forest": 64.021430781451
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "year": 2025,
+      "actual": 71.0,
+      "flat": 38.0,
+      "linear": 62.733333333333,
+      "logistic": 85.404289662128,
+      "forest": 73.177030446778
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "year": 2026,
+      "actual": null,
+      "flat": 71.0,
+      "linear": 78.266666666667,
+      "logistic": 76.836457754109,
+      "forest": 74.088796980797
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "year": 2023,
+      "actual": 12.0,
+      "flat": 8.9,
+      "linear": 10.332,
+      "logistic": 14.832777356832,
+      "forest": 14.005087393162
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "year": 2024,
+      "actual": 11.0,
+      "flat": 8.9,
+      "linear": 12.171142857143,
+      "logistic": 22.229522078687,
+      "forest": 26.604705363535
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "year": 2025,
+      "actual": 20.0,
+      "flat": 8.9,
+      "linear": 14.010285714286,
+      "logistic": 31.931879501934,
+      "forest": 38.874587026473
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "year": 2026,
+      "actual": null,
+      "flat": 20.0,
+      "linear": 19.786666666667,
+      "logistic": 23.204632298337,
+      "forest": 26.221674938512
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "year": 2023,
+      "actual": 8.8,
+      "flat": 5.4,
+      "linear": 5.476,
+      "logistic": 9.942275562243,
+      "forest": 9.947743542106
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "year": 2024,
+      "actual": 10.0,
+      "flat": 5.4,
+      "linear": 6.497714285714,
+      "logistic": 17.305840953179,
+      "forest": 17.905153133441
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "year": 2025,
+      "actual": 17.0,
+      "flat": 5.4,
+      "linear": 7.519428571429,
+      "logistic": 28.403071672347,
+      "forest": 25.995459355459
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "year": 2026,
+      "actual": null,
+      "flat": 17.0,
+      "linear": 17.68,
+      "logistic": 23.496899659421,
+      "forest": 24.585736774282
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "year": 2023,
+      "actual": 54.0,
+      "flat": 38.0,
+      "linear": 43.566666666667,
+      "logistic": 55.53003574697,
+      "forest": 45.202071666394
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "year": 2024,
+      "actual": 50.0,
+      "flat": 38.0,
+      "linear": 51.195238095238,
+      "logistic": 69.612837265799,
+      "forest": 62.770677025022
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "year": 2025,
+      "actual": 57.0,
+      "flat": 38.0,
+      "linear": 58.82380952381,
+      "logistic": 80.779525542313,
+      "forest": 71.786970894293
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "year": 2026,
+      "actual": null,
+      "flat": 57.0,
+      "linear": 68.133333333333,
+      "logistic": 68.080522568496,
+      "forest": 66.244432078594
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "year": 2023,
+      "actual": 25.0,
+      "flat": 20.0,
+      "linear": 23.546666666667,
+      "logistic": 31.826023705087,
+      "forest": 29.85606475284
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "year": 2024,
+      "actual": 24.0,
+      "flat": 20.0,
+      "linear": 27.68380952381,
+      "logistic": 43.926228944546,
+      "forest": 44.793210157167
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "year": 2025,
+      "actual": 26.0,
+      "flat": 20.0,
+      "linear": 31.820952380952,
+      "logistic": 56.794348101745,
+      "forest": 55.191422113444
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "year": 2026,
+      "actual": null,
+      "flat": 26.0,
+      "linear": 30.6,
+      "logistic": 31.306280594169,
+      "forest": 31.004792165057
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "year": 2023,
+      "actual": 23.0,
+      "flat": 22.0,
+      "linear": 25.233333333333,
+      "logistic": 34.463983834229,
+      "forest": 31.264485889111
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "year": 2024,
+      "actual": 27.0,
+      "flat": 22.0,
+      "linear": 29.647619047619,
+      "logistic": 47.264179880005,
+      "forest": 46.798935481843
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "year": 2025,
+      "actual": 35.0,
+      "flat": 22.0,
+      "linear": 34.061904761905,
+      "logistic": 60.434452057129,
+      "forest": 57.041370333743
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "year": 2026,
+      "actual": null,
+      "flat": 35.0,
+      "linear": 37.466666666667,
+      "logistic": 39.715761238141,
+      "forest": 43.074947938173
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "year": 2023,
+      "actual": 13.0,
+      "flat": 7.9,
+      "linear": 9.122666666667,
+      "logistic": 14.6363261981,
+      "forest": 11.760439203389
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "year": 2024,
+      "actual": 12.0,
+      "flat": 7.9,
+      "linear": 10.851523809524,
+      "logistic": 23.630074521598,
+      "forest": 25.582320813641
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "year": 2025,
+      "actual": 14.0,
+      "flat": 7.9,
+      "linear": 12.580380952381,
+      "logistic": 35.830619287828,
+      "forest": 36.900290294501
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "year": 2026,
+      "actual": null,
+      "flat": 14.0,
+      "linear": 17.106666666667,
+      "logistic": 18.390816749316,
+      "forest": 19.417856213971
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 8.6,
+      "linear": 9.846666666667,
+      "logistic": 13.329303761564,
+      "forest": 14.738349906112
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "year": 2024,
+      "actual": 12.0,
+      "flat": 8.6,
+      "linear": 11.48380952381,
+      "logistic": 19.064603574725,
+      "forest": 25.428335185565
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "year": 2025,
+      "actual": 14.0,
+      "flat": 8.6,
+      "linear": 13.120952380952,
+      "logistic": 26.512776954551,
+      "forest": 37.833485848021
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "year": 2026,
+      "actual": null,
+      "flat": 14.0,
+      "linear": 15.94,
+      "logistic": 17.194479138037,
+      "forest": 18.730191122331
+    },
+    {
+      "code": "IDN",
+      "name": "Indonesia",
+      "year": 2023,
+      "actual": 2.2,
+      "flat": 1.4,
+      "linear": 1.014902666667,
+      "logistic": 12.841007171228,
+      "forest": 2.221399185814
+    },
+    {
+      "code": "IDN",
+      "name": "Indonesia",
+      "year": 2024,
+      "actual": 6.8,
+      "flat": 1.4,
+      "linear": 1.227140095238,
+      "logistic": 60.468208991153,
+      "forest": 2.533146908908
+    },
+    {
+      "code": "IDN",
+      "name": "Indonesia",
+      "year": 2025,
+      "actual": 15.0,
+      "flat": 1.4,
+      "linear": 1.43937752381,
+      "logistic": 94.076135385589,
+      "forest": 3.254636916787
+    },
+    {
+      "code": "IDN",
+      "name": "Indonesia",
+      "year": 2026,
+      "actual": null,
+      "flat": 15.0,
+      "linear": 13.805,
+      "logistic": 31.158794445599,
+      "forest": 22.297872329522
+    },
+    {
+      "code": "IND",
+      "name": "India",
+      "year": 2023,
+      "actual": 2.1,
+      "flat": 1.4,
+      "linear": 1.143933333333,
+      "logistic": 4.66179082363,
+      "forest": 2.517847154327
+    },
+    {
+      "code": "IND",
+      "name": "India",
+      "year": 2024,
+      "actual": 2.1,
+      "flat": 1.4,
+      "linear": 1.374819047619,
+      "logistic": 14.413820589875,
+      "forest": 3.65769338928
+    },
+    {
+      "code": "IND",
+      "name": "India",
+      "year": 2025,
+      "actual": 4.0,
+      "flat": 1.4,
+      "linear": 1.605704761905,
+      "logistic": 36.710848636473,
+      "forest": 5.39304224507
+    },
+    {
+      "code": "IND",
+      "name": "India",
+      "year": 2026,
+      "actual": null,
+      "flat": 4.0,
+      "linear": 4.205333333333,
+      "logistic": 5.970086456022,
+      "forest": 6.97218490861
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "year": 2023,
+      "actual": 27.0,
+      "flat": 22.0,
+      "linear": 23.926666666667,
+      "logistic": 35.5813321004,
+      "forest": 28.233561070411
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "year": 2024,
+      "actual": 25.0,
+      "flat": 22.0,
+      "linear": 28.295238095238,
+      "logistic": 50.589168241891,
+      "forest": 46.597811684344
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "year": 2025,
+      "actual": 34.0,
+      "flat": 22.0,
+      "linear": 32.66380952381,
+      "logistic": 65.491574410158,
+      "forest": 57.376806220078
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "year": 2026,
+      "actual": null,
+      "flat": 34.0,
+      "linear": 38.4,
+      "logistic": 40.405352762344,
+      "forest": 40.63708788575
+    },
+    {
+      "code": "ISL",
+      "name": "Iceland",
+      "year": 2023,
+      "actual": 71.0,
+      "flat": 69.0,
+      "linear": 86.933333333333,
+      "logistic": 85.798537643323,
+      "forest": 77.08507513875
+    },
+    {
+      "code": "ISL",
+      "name": "Iceland",
+      "year": 2024,
+      "actual": 43.0,
+      "flat": 69.0,
+      "linear": 99.819047619048,
+      "logistic": 91.901191392401,
+      "forest": 92.142775253645
+    },
+    {
+      "code": "ISL",
+      "name": "Iceland",
+      "year": 2025,
+      "actual": 62.0,
+      "flat": 69.0,
+      "linear": 100.0,
+      "logistic": 95.518392559441,
+      "forest": 100.0
+    },
+    {
+      "code": "ISL",
+      "name": "Iceland",
+      "year": 2026,
+      "actual": null,
+      "flat": 62.0,
+      "linear": 58.266666666667,
+      "logistic": 61.166666758118,
+      "forest": 68.169106847782
+    },
+    {
+      "code": "ISR",
+      "name": "Israel",
+      "year": 2023,
+      "actual": 17.0,
+      "flat": 12.0,
+      "linear": 11.686666666667,
+      "logistic": 21.759593532455,
+      "forest": 20.376662352219
+    },
+    {
+      "code": "ISR",
+      "name": "Israel",
+      "year": 2024,
+      "actual": 19.0,
+      "flat": 12.0,
+      "linear": 13.84380952381,
+      "logistic": 35.949957316423,
+      "forest": 32.849250469633
+    },
+    {
+      "code": "ISR",
+      "name": "Israel",
+      "year": 2025,
+      "actual": 21.0,
+      "flat": 12.0,
+      "linear": 16.000952380952,
+      "logistic": 53.112417640336,
+      "forest": 44.414267388703
+    },
+    {
+      "code": "ISR",
+      "name": "Israel",
+      "year": 2026,
+      "actual": null,
+      "flat": 21.0,
+      "linear": 26.413333333333,
+      "logistic": 29.044004235765,
+      "forest": 24.984700763833
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "year": 2023,
+      "actual": 9.2,
+      "flat": 8.5,
+      "linear": 10.942,
+      "logistic": 15.315137106649,
+      "forest": 12.685092522293
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "year": 2024,
+      "actual": 7.5,
+      "flat": 8.5,
+      "linear": 12.952571428571,
+      "logistic": 22.958532835632,
+      "forest": 26.259849998345
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "year": 2025,
+      "actual": 13.0,
+      "flat": 8.5,
+      "linear": 14.963142857143,
+      "logistic": 32.933084325171,
+      "forest": 37.392111378972
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "year": 2026,
+      "actual": null,
+      "flat": 13.0,
+      "linear": 12.573333333333,
+      "logistic": 13.20945366998,
+      "forest": 17.34350520378
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "year": 2023,
+      "actual": 9.4,
+      "flat": 7.2,
+      "linear": 8.4,
+      "logistic": 11.286763120375,
+      "forest": 9.749374057424
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "year": 2024,
+      "actual": 21.0,
+      "flat": 7.2,
+      "linear": 9.714285714286,
+      "logistic": 15.812498093965,
+      "forest": 24.267588025863
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "year": 2025,
+      "actual": 12.0,
+      "flat": 7.2,
+      "linear": 11.028571428571,
+      "logistic": 21.708873334676,
+      "forest": 34.353878358289
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "year": 2026,
+      "actual": null,
+      "flat": 12.0,
+      "linear": 18.973333333333,
+      "logistic": 20.425304822745,
+      "forest": 14.715765839281
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "year": 2023,
+      "actual": 3.5,
+      "flat": 2.8,
+      "linear": 2.145333333333,
+      "logistic": 2.946456448043,
+      "forest": 5.74609008399
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "year": 2024,
+      "actual": 2.8,
+      "flat": 2.8,
+      "linear": 2.378761904762,
+      "logistic": 3.82360556228,
+      "forest": 9.496081945832
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "year": 2025,
+      "actual": 3.0,
+      "flat": 2.8,
+      "linear": 2.61219047619,
+      "logistic": 4.948564514392,
+      "forest": 15.09513048322
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "year": 2026,
+      "actual": null,
+      "flat": 3.0,
+      "linear": 4.01,
+      "logistic": 4.109034888774,
+      "forest": 6.837368868196
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "year": 2023,
+      "actual": 8.9,
+      "flat": 9.6,
+      "linear": 9.326666666667,
+      "logistic": 13.681333490171,
+      "forest": 18.24906040996
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "year": 2024,
+      "actual": 7.4,
+      "flat": 9.6,
+      "linear": 10.769523809524,
+      "logistic": 19.72471529026,
+      "forest": 30.827769060301
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "year": 2025,
+      "actual": 11.0,
+      "flat": 9.6,
+      "linear": 12.212380952381,
+      "logistic": 27.584522451916,
+      "forest": 41.905327726513
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "year": 2026,
+      "actual": null,
+      "flat": 11.0,
+      "linear": 12.126666666667,
+      "logistic": 12.568459462095,
+      "forest": 17.032448415473
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 8.1,
+      "linear": 7.798666666667,
+      "logistic": 15.240594099384,
+      "forest": 13.378315643427
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "year": 2024,
+      "actual": 12.0,
+      "flat": 8.1,
+      "linear": 9.269238095238,
+      "logistic": 26.908252281606,
+      "forest": 23.162878352861
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "year": 2025,
+      "actual": 19.0,
+      "flat": 8.1,
+      "linear": 10.73980952381,
+      "logistic": 42.97893334137,
+      "forest": 34.354736613922
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "year": 2026,
+      "actual": null,
+      "flat": 19.0,
+      "linear": 20.353333333333,
+      "logistic": 25.066696977178,
+      "forest": 27.034480567088
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "year": 2023,
+      "actual": 1.5,
+      "flat": 0.96,
+      "linear": 1.094333333333,
+      "logistic": 1.583493719992,
+      "forest": 1.893055971251
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "year": 2024,
+      "actual": 2.2,
+      "flat": 0.96,
+      "linear": 1.28219047619,
+      "logistic": 2.44173846257,
+      "forest": 2.584764865305
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "year": 2025,
+      "actual": 7.0,
+      "flat": 0.96,
+      "linear": 1.470047619048,
+      "logistic": 3.747434873274,
+      "forest": 2.930777694713
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "year": 2026,
+      "actual": null,
+      "flat": 7.0,
+      "linear": 5.89,
+      "logistic": 15.058901400411,
+      "forest": 8.717047934963
+    },
+    {
+      "code": "MYS",
+      "name": "Malaysia",
+      "year": 2023,
+      "actual": 1.5,
+      "flat": 0.49,
+      "linear": 0.0,
+      "logistic": 0.745000000088,
+      "forest": 0.978249805071
+    },
+    {
+      "code": "MYS",
+      "name": "Malaysia",
+      "year": 2024,
+      "actual": 3.1,
+      "flat": 0.49,
+      "linear": 0.0,
+      "logistic": 0.745000000088,
+      "forest": 1.861619554936
+    },
+    {
+      "code": "MYS",
+      "name": "Malaysia",
+      "year": 2025,
+      "actual": 7.0,
+      "flat": 0.49,
+      "linear": 0.0,
+      "logistic": 0.745000000088,
+      "forest": 2.935205031173
+    },
+    {
+      "code": "MYS",
+      "name": "Malaysia",
+      "year": 2026,
+      "actual": null,
+      "flat": 7.0,
+      "linear": 6.462,
+      "logistic": 14.817643918351,
+      "forest": 10.474209942481
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "year": 2023,
+      "actual": 44.0,
+      "flat": 35.0,
+      "linear": 41.573333333333,
+      "logistic": 47.135072432936,
+      "forest": 48.257484781885
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "year": 2024,
+      "actual": 48.0,
+      "flat": 35.0,
+      "linear": 47.899047619048,
+      "logistic": 57.347323273229,
+      "forest": 61.126942556712
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "year": 2025,
+      "actual": 58.0,
+      "flat": 35.0,
+      "linear": 54.224761904762,
+      "logistic": 66.969259352927,
+      "forest": 70.263013771786
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "year": 2026,
+      "actual": null,
+      "flat": 58.0,
+      "linear": 62.933333333333,
+      "logistic": 63.72797514361,
+      "forest": 64.942941928442
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "year": 2023,
+      "actual": 90.0,
+      "flat": 89.0,
+      "linear": 100.0,
+      "logistic": 93.177722210236,
+      "forest": 97.79555954231
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "year": 2024,
+      "actual": 92.0,
+      "flat": 89.0,
+      "linear": 100.0,
+      "logistic": 95.870209413706,
+      "forest": 100.0
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "year": 2025,
+      "actual": 97.0,
+      "flat": 89.0,
+      "linear": 100.0,
+      "logistic": 97.52826505808,
+      "forest": 100.0
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "year": 2026,
+      "actual": null,
+      "flat": 97.0,
+      "linear": 100.0,
+      "logistic": 97.250861648402,
+      "forest": 95.118421130721
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "year": 2023,
+      "actual": 27.0,
+      "flat": 24.0,
+      "linear": 20.8,
+      "logistic": 33.203688856232,
+      "forest": 34.971878714804
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "year": 2024,
+      "actual": 11.0,
+      "flat": 24.0,
+      "linear": 24.114285714286,
+      "logistic": 47.082311794946,
+      "forest": 42.483522927073
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "year": 2025,
+      "actual": 12.0,
+      "flat": 24.0,
+      "linear": 27.428571428571,
+      "logistic": 61.427222985964,
+      "forest": 56.937233737006
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "year": 2026,
+      "actual": null,
+      "flat": 12.0,
+      "linear": 18.48,
+      "logistic": 17.903019248556,
+      "forest": 17.588771205461
+    },
+    {
+      "code": "PHL",
+      "name": "Philippines",
+      "year": 2023,
+      "actual": 0.16,
+      "flat": 0.15,
+      "linear": 0.24122,
+      "logistic": 0.24696708095,
+      "forest": 0.299225398293
+    },
+    {
+      "code": "PHL",
+      "name": "Philippines",
+      "year": 2024,
+      "actual": 1.3,
+      "flat": 0.15,
+      "linear": 0.277411428571,
+      "logistic": 0.311970703644,
+      "forest": 0.559632564152
+    },
+    {
+      "code": "PHL",
+      "name": "Philippines",
+      "year": 2025,
+      "actual": 10.0,
+      "flat": 0.15,
+      "linear": 0.313602857143,
+      "logistic": 0.394016195593,
+      "forest": 1.27035250264
+    },
+    {
+      "code": "PHL",
+      "name": "Philippines",
+      "year": 2026,
+      "actual": null,
+      "flat": 10.0,
+      "linear": 7.236666666667,
+      "logistic": 48.229532563427,
+      "forest": 16.015435785511
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "year": 2023,
+      "actual": 6.4,
+      "flat": 5.9,
+      "linear": 6.044,
+      "logistic": 10.956901990759,
+      "forest": 12.792310712028
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "year": 2024,
+      "actual": 6.7,
+      "flat": 5.9,
+      "linear": 7.182285714286,
+      "logistic": 19.038032986888,
+      "forest": 24.023376608577
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "year": 2025,
+      "actual": 14.0,
+      "flat": 5.9,
+      "linear": 8.320571428571,
+      "logistic": 31.004035363053,
+      "forest": 27.767107307507
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "year": 2026,
+      "actual": null,
+      "flat": 14.0,
+      "linear": 13.446666666667,
+      "logistic": 17.606034551963,
+      "forest": 20.963069431002
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "year": 2023,
+      "actual": 32.0,
+      "flat": 22.0,
+      "linear": 26.726666666667,
+      "logistic": 33.549949384663,
+      "forest": 31.274112703038
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "year": 2024,
+      "actual": 33.0,
+      "flat": 22.0,
+      "linear": 31.215238095238,
+      "logistic": 44.417355081691,
+      "forest": 45.304087109382
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "year": 2025,
+      "actual": 38.0,
+      "flat": 22.0,
+      "linear": 35.70380952381,
+      "logistic": 55.846476834519,
+      "forest": 55.647817604065
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "year": 2026,
+      "actual": null,
+      "flat": 38.0,
+      "linear": 43.733333333333,
+      "logistic": 45.665207231178,
+      "forest": 38.933949502839
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 9.0,
+      "linear": 9.194,
+      "logistic": 16.155898227205,
+      "forest": 16.417370692544
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "year": 2024,
+      "actual": 6.5,
+      "flat": 9.0,
+      "linear": 10.922285714286,
+      "logistic": 26.95948100916,
+      "forest": 29.163417436925
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "year": 2025,
+      "actual": 5.6,
+      "flat": 9.0,
+      "linear": 12.650571428571,
+      "logistic": 41.418661069019,
+      "forest": 40.056226538812
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "year": 2026,
+      "actual": null,
+      "flat": 5.6,
+      "linear": 8.573333333333,
+      "logistic": 8.324455802543,
+      "forest": 10.507340706635
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "year": 2023,
+      "actual": 0.5,
+      "flat": 0.13,
+      "linear": 0.166833333333,
+      "logistic": 0.186005883553,
+      "forest": 0.248392045689
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "year": 2024,
+      "actual": 2.5,
+      "flat": 0.13,
+      "linear": 0.190247619048,
+      "logistic": 0.237617936375,
+      "forest": 0.431924049839
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "year": 2025,
+      "actual": 2.0,
+      "flat": 0.13,
+      "linear": 0.213661904762,
+      "logistic": 0.303507516522,
+      "forest": 0.984284460165
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "year": 2026,
+      "actual": null,
+      "flat": 2.0,
+      "linear": 2.591333333333,
+      "logistic": 3.96210257904,
+      "forest": 3.139383910349
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "year": 2023,
+      "actual": 21.0,
+      "flat": 15.0,
+      "linear": 14.186666666667,
+      "logistic": 27.825513364193,
+      "forest": 22.741824192231
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "year": 2024,
+      "actual": 34.0,
+      "flat": 15.0,
+      "linear": 16.826666666667,
+      "logistic": 45.555557843645,
+      "forest": 33.938135658518
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "year": 2025,
+      "actual": 37.0,
+      "flat": 15.0,
+      "linear": 19.466666666667,
+      "logistic": 64.488652566608,
+      "forest": 47.515985360383
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "year": 2026,
+      "actual": null,
+      "flat": 37.0,
+      "linear": 45.186666666667,
+      "logistic": 51.934120729191,
+      "forest": 38.389742538943
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "year": 2023,
+      "actual": 6.1,
+      "flat": 3.7,
+      "linear": 4.390666666667,
+      "logistic": 6.251948829823,
+      "forest": 6.723700974026
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "year": 2024,
+      "actual": 4.8,
+      "flat": 3.7,
+      "linear": 5.174666666667,
+      "logistic": 9.607832897968,
+      "forest": 13.296020763496
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "year": 2025,
+      "actual": 9.1,
+      "flat": 3.7,
+      "linear": 5.958666666667,
+      "logistic": 14.486709089212,
+      "forest": 18.114768444518
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "year": 2026,
+      "actual": null,
+      "flat": 9.1,
+      "linear": 9.013333333333,
+      "logistic": 10.811829064549,
+      "forest": 13.695231111263
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 6.2,
+      "linear": 6.418,
+      "logistic": 10.202082303786,
+      "forest": 12.720383998001
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "year": 2024,
+      "actual": 8.1,
+      "flat": 6.2,
+      "linear": 7.540285714286,
+      "logistic": 16.13797331829,
+      "forest": 20.754337721157
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "year": 2025,
+      "actual": 15.0,
+      "flat": 6.2,
+      "linear": 8.662571428571,
+      "logistic": 24.582107524259,
+      "forest": 23.606597016872
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "year": 2026,
+      "actual": null,
+      "flat": 15.0,
+      "linear": 15.586666666667,
+      "logistic": 18.529742208201,
+      "forest": 22.065141564424
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "year": 2023,
+      "actual": 60.0,
+      "flat": 54.0,
+      "linear": 62.62,
+      "logistic": 71.531786155877,
+      "forest": 60.935658019855
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "year": 2024,
+      "actual": 58.0,
+      "flat": 54.0,
+      "linear": 73.24,
+      "logistic": 82.702400583642,
+      "forest": 74.533015070115
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "year": 2025,
+      "actual": 61.0,
+      "flat": 54.0,
+      "linear": 83.86,
+      "logistic": 90.09663347673,
+      "forest": 87.448591793764
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "year": 2026,
+      "actual": null,
+      "flat": 61.0,
+      "linear": 70.933333333333,
+      "logistic": 70.371994732716,
+      "forest": 63.27213500666
+    },
+    {
+      "code": "THA",
+      "name": "Thailand",
+      "year": 2023,
+      "actual": 11.0,
+      "flat": 2.3,
+      "linear": 2.331333333333,
+      "logistic": 3.022550372581,
+      "forest": 3.363956896622
+    },
+    {
+      "code": "THA",
+      "name": "Thailand",
+      "year": 2024,
+      "actual": 13.0,
+      "flat": 2.3,
+      "linear": 2.688476190476,
+      "logistic": 4.218155129072,
+      "forest": 5.708949038701
+    },
+    {
+      "code": "THA",
+      "name": "Thailand",
+      "year": 2025,
+      "actual": 23.0,
+      "flat": 2.3,
+      "linear": 3.045619047619,
+      "logistic": 5.858126525058,
+      "forest": 9.889276472606
+    },
+    {
+      "code": "THA",
+      "name": "Thailand",
+      "year": 2026,
+      "actual": null,
+      "flat": 23.0,
+      "linear": 23.96,
+      "logistic": 36.16595579854,
+      "forest": 28.831970867096
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "year": 2023,
+      "actual": 7.2,
+      "flat": 1.3,
+      "linear": 1.211266666667,
+      "logistic": 2.964068205032,
+      "forest": 1.827597715895
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "year": 2024,
+      "actual": 11.0,
+      "flat": 1.3,
+      "linear": 1.448580952381,
+      "logistic": 6.552466112985,
+      "forest": 2.89772457117
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "year": 2025,
+      "actual": 22.0,
+      "flat": 1.3,
+      "linear": 1.685895238095,
+      "logistic": 13.864396403333,
+      "forest": 5.173681847967
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "year": 2026,
+      "actual": null,
+      "flat": 22.0,
+      "linear": 21.652666666667,
+      "logistic": 38.307264242112,
+      "forest": 27.948503404003
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "year": 2023,
+      "actual": 9.7,
+      "flat": 7.7,
+      "linear": 7.34,
+      "logistic": 10.94807512657,
+      "forest": 13.270687847338
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "year": 2024,
+      "actual": 10.0,
+      "flat": 7.7,
+      "linear": 8.465714285714,
+      "logistic": 15.960460541949,
+      "forest": 27.858870184177
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "year": 2025,
+      "actual": 10.0,
+      "flat": 7.7,
+      "linear": 9.591428571429,
+      "logistic": 22.683143526185,
+      "forest": 39.656993731804
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "year": 2026,
+      "actual": null,
+      "flat": 10.0,
+      "linear": 13.04,
+      "logistic": 13.690606886442,
+      "forest": 15.523376665927
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "year": 2023,
+      "actual": 0.3,
+      "flat": 0.17,
+      "linear": 0.161666666667,
+      "logistic": 0.208915273494,
+      "forest": 0.300864909029
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "year": 2024,
+      "actual": 0.54,
+      "flat": 0.17,
+      "linear": 0.183380952381,
+      "logistic": 0.279685528349,
+      "forest": 0.765683641164
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "year": 2025,
+      "actual": 0.88,
+      "flat": 0.17,
+      "linear": 0.205095238095,
+      "logistic": 0.374339346707,
+      "forest": 1.015648052475
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "year": 2026,
+      "actual": null,
+      "flat": 0.88,
+      "linear": 0.8856,
+      "logistic": 1.493728805115,
+      "forest": 1.903549752424
+    }
+  ],
+  "scores": [
+    {
+      "scope": "all",
+      "model": "flat",
+      "n": 147,
+      "mae": 6.477755102041,
+      "rmse": 8.937618007403,
+      "bias": -5.296802721088
+    },
+    {
+      "scope": "all",
+      "model": "linear",
+      "n": 147,
+      "mae": 5.601205472627,
+      "rmse": 9.092882668574,
+      "bias": -1.091909962423
+    },
+    {
+      "scope": "all",
+      "model": "logistic",
+      "n": 147,
+      "mae": 12.494014163798,
+      "rmse": 18.248429652187,
+      "bias": 11.218980489479
+    },
+    {
+      "scope": "all",
+      "model": "forest",
+      "n": 147,
+      "mae": 10.627663302084,
+      "rmse": 14.83678235356,
+      "bias": 8.85132794353
+    },
+    {
+      "scope": "2023",
+      "model": "flat",
+      "n": 49,
+      "mae": 3.777755102041,
+      "rmse": 5.224077108222,
+      "bias": -3.463469387755
+    },
+    {
+      "scope": "2023",
+      "model": "linear",
+      "n": 49,
+      "mae": 3.568813959184,
+      "rmse": 5.203032911558,
+      "bias": -1.698750557823
+    },
+    {
+      "scope": "2023",
+      "model": "logistic",
+      "n": 49,
+      "mae": 4.598635698933,
+      "rmse": 6.715021912204,
+      "bias": 3.876667423216
+    },
+    {
+      "scope": "2023",
+      "model": "forest",
+      "n": 49,
+      "mae": 3.367716716945,
+      "rmse": 4.643609250424,
+      "bias": 1.885701250815
+    },
+    {
+      "scope": "2024",
+      "model": "flat",
+      "n": 49,
+      "mae": 6.21306122449,
+      "rmse": 8.605949531977,
+      "bias": -3.939591836735
+    },
+    {
+      "scope": "2024",
+      "model": "linear",
+      "n": 49,
+      "mae": 6.022075819242,
+      "rmse": 10.741367856091,
+      "bias": 0.351727873664
+    },
+    {
+      "scope": "2024",
+      "model": "logistic",
+      "n": 49,
+      "mae": 13.417698731272,
+      "rmse": 18.256923017127,
+      "bias": 12.280205609927
+    },
+    {
+      "scope": "2024",
+      "model": "forest",
+      "n": 49,
+      "mae": 12.005992677762,
+      "rmse": 15.697650340542,
+      "bias": 10.804675174015
+    },
+    {
+      "scope": "2025",
+      "model": "flat",
+      "n": 49,
+      "mae": 9.442448979592,
+      "rmse": 11.759664024078,
+      "bias": -8.487346938776
+    },
+    {
+      "scope": "2025",
+      "model": "linear",
+      "n": 49,
+      "mae": 7.212726639456,
+      "rmse": 10.275845988274,
+      "bias": -1.92870720311
+    },
+    {
+      "scope": "2025",
+      "model": "logistic",
+      "n": 49,
+      "mae": 19.465708061188,
+      "rmse": 24.912021133937,
+      "bias": 17.500068435294
+    },
+    {
+      "scope": "2025",
+      "model": "forest",
+      "n": 49,
+      "mae": 16.509280511545,
+      "rmse": 19.809366439544,
+      "bias": 13.863607405759
+    },
+    {
+      "scope": "ARE",
+      "model": "flat",
+      "n": 3,
+      "mae": 1.433333333333,
+      "rmse": 1.905255888326,
+      "bias": -1.433333333333
+    },
+    {
+      "scope": "ARE",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.135542857143,
+      "rmse": 1.286978748871,
+      "bias": -1.135542857143
+    },
+    {
+      "scope": "ARE",
+      "model": "logistic",
+      "n": 3,
+      "mae": 27.811577526301,
+      "rmse": 32.265307547975,
+      "bias": 27.811577526301
+    },
+    {
+      "scope": "ARE",
+      "model": "forest",
+      "n": 3,
+      "mae": 14.771670834431,
+      "rmse": 15.917766512497,
+      "bias": 14.771670834431
+    },
+    {
+      "scope": "AUS",
+      "model": "flat",
+      "n": 3,
+      "mae": 7.566666666667,
+      "rmse": 7.755213300312,
+      "bias": -7.566666666667
+    },
+    {
+      "scope": "AUS",
+      "model": "linear",
+      "n": 3,
+      "mae": 6.922666666667,
+      "rmse": 6.998486884082,
+      "bias": -6.922666666667
+    },
+    {
+      "scope": "AUS",
+      "model": "logistic",
+      "n": 3,
+      "mae": 6.376241917665,
+      "rmse": 7.941581748511,
+      "bias": 5.276555893717
+    },
+    {
+      "scope": "AUS",
+      "model": "forest",
+      "n": 3,
+      "mae": 5.839439610653,
+      "rmse": 6.843867480285,
+      "bias": 4.434847657326
+    },
+    {
+      "scope": "AUT",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.333333333333,
+      "rmse": 6.055300708195,
+      "bias": -5.333333333333
+    },
+    {
+      "scope": "AUT",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.771111111111,
+      "rmse": 4.293338509314,
+      "bias": 2.94
+    },
+    {
+      "scope": "AUT",
+      "model": "logistic",
+      "n": 3,
+      "mae": 21.139313629513,
+      "rmse": 23.143451308746,
+      "bias": 21.139313629513
+    },
+    {
+      "scope": "AUT",
+      "model": "forest",
+      "n": 3,
+      "mae": 15.916219820492,
+      "rmse": 18.939312707407,
+      "bias": 15.916219820492
+    },
+    {
+      "scope": "BEL",
+      "model": "flat",
+      "n": 3,
+      "mae": 16.666666666667,
+      "rmse": 16.713268182296,
+      "bias": -16.666666666667
+    },
+    {
+      "scope": "BEL",
+      "model": "linear",
+      "n": 3,
+      "mae": 10.070476190476,
+      "rmse": 10.449386142176,
+      "bias": -10.070476190476
+    },
+    {
+      "scope": "BEL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 12.775861568558,
+      "rmse": 16.228448426332,
+      "bias": 12.227209078907
+    },
+    {
+      "scope": "BEL",
+      "model": "forest",
+      "n": 3,
+      "mae": 8.25247068037,
+      "rmse": 9.724857029434,
+      "bias": 4.642858923608
+    },
+    {
+      "scope": "BRA",
+      "model": "flat",
+      "n": 3,
+      "mae": 4.933333333333,
+      "rmse": 5.511200716117,
+      "bias": -4.933333333333
+    },
+    {
+      "scope": "BRA",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.61860952381,
+      "rmse": 5.139854499489,
+      "bias": -4.61860952381
+    },
+    {
+      "scope": "BRA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 0.747074424469,
+      "rmse": 0.940119402315,
+      "bias": -0.60546079755
+    },
+    {
+      "scope": "BRA",
+      "model": "forest",
+      "n": 3,
+      "mae": 3.185278880852,
+      "rmse": 3.514328687326,
+      "bias": -3.185278880852
+    },
+    {
+      "scope": "CAN",
+      "model": "flat",
+      "n": 3,
+      "mae": 4.166666666667,
+      "rmse": 4.856267428111,
+      "bias": -4.166666666667
+    },
+    {
+      "scope": "CAN",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.528571428571,
+      "rmse": 3.813884052331,
+      "bias": -2.160952380952
+    },
+    {
+      "scope": "CAN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 5.042914902382,
+      "rmse": 7.944339499574,
+      "bias": 5.042914902382
+    },
+    {
+      "scope": "CAN",
+      "model": "forest",
+      "n": 3,
+      "mae": 16.639850084437,
+      "rmse": 19.190924070127,
+      "bias": 16.639850084437
+    },
+    {
+      "scope": "CHE",
+      "model": "flat",
+      "n": 3,
+      "mae": 4.666666666667,
+      "rmse": 5.291502622129,
+      "bias": -4.666666666667
+    },
+    {
+      "scope": "CHE",
+      "model": "linear",
+      "n": 3,
+      "mae": 5.445714285714,
+      "rmse": 6.349904421942,
+      "bias": 5.445714285714
+    },
+    {
+      "scope": "CHE",
+      "model": "logistic",
+      "n": 3,
+      "mae": 21.392131209009,
+      "rmse": 23.09254452129,
+      "bias": 21.392131209009
+    },
+    {
+      "scope": "CHE",
+      "model": "forest",
+      "n": 3,
+      "mae": 18.456621133993,
+      "rmse": 21.068938851737,
+      "bias": 18.456621133993
+    },
+    {
+      "scope": "CHL",
+      "model": "flat",
+      "n": 3,
+      "mae": 1.683333333333,
+      "rmse": 2.147285107603,
+      "bias": -1.683333333333
+    },
+    {
+      "scope": "CHL",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.621047619048,
+      "rmse": 2.050019313,
+      "bias": -1.621047619048
+    },
+    {
+      "scope": "CHL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 0.610498616436,
+      "rmse": 0.731547058416,
+      "bias": -0.452989487278
+    },
+    {
+      "scope": "CHL",
+      "model": "forest",
+      "n": 3,
+      "mae": 0.295564064496,
+      "rmse": 0.332737530776,
+      "bias": -0.135542839795
+    },
+    {
+      "scope": "CHN",
+      "model": "flat",
+      "n": 3,
+      "mae": 17.333333333333,
+      "rmse": 18.421002506197,
+      "bias": -17.333333333333
+    },
+    {
+      "scope": "CHN",
+      "model": "linear",
+      "n": 3,
+      "mae": 14.318095238095,
+      "rmse": 14.536091980585,
+      "bias": -14.318095238095
+    },
+    {
+      "scope": "CHN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 16.509335559096,
+      "rmse": 18.102219142308,
+      "bias": 16.509335559096
+    },
+    {
+      "scope": "CHN",
+      "model": "forest",
+      "n": 3,
+      "mae": 4.349087686512,
+      "rmse": 5.651967072342,
+      "bias": 3.01364581357
+    },
+    {
+      "scope": "COL",
+      "model": "flat",
+      "n": 3,
+      "mae": 4.866666666667,
+      "rmse": 5.536545252532,
+      "bias": -4.866666666667
+    },
+    {
+      "scope": "COL",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.355904761905,
+      "rmse": 4.931034236289,
+      "bias": -4.355904761905
+    },
+    {
+      "scope": "COL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 0.693982774194,
+      "rmse": 0.964936724485,
+      "bias": -0.651167329194
+    },
+    {
+      "scope": "COL",
+      "model": "forest",
+      "n": 3,
+      "mae": 1.579220550141,
+      "rmse": 1.62413847998,
+      "bias": -0.392679975579
+    },
+    {
+      "scope": "CRI",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.4,
+      "rmse": 7.044619696383,
+      "bias": -6.4
+    },
+    {
+      "scope": "CRI",
+      "model": "linear",
+      "n": 3,
+      "mae": 5.298285714286,
+      "rmse": 5.62672676081,
+      "bias": -5.298285714286
+    },
+    {
+      "scope": "CRI",
+      "model": "logistic",
+      "n": 3,
+      "mae": 9.973360498855,
+      "rmse": 11.934342342431,
+      "bias": 9.973360498855
+    },
+    {
+      "scope": "CRI",
+      "model": "forest",
+      "n": 3,
+      "mae": 7.882743068251,
+      "rmse": 9.469641948407,
+      "bias": 7.882743068251
+    },
+    {
+      "scope": "CZE",
+      "model": "flat",
+      "n": 3,
+      "mae": 3.5,
+      "rmse": 3.994579660824,
+      "bias": -3.5
+    },
+    {
+      "scope": "CZE",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.923619047619,
+      "rmse": 2.307681460548,
+      "bias": -1.923619047619
+    },
+    {
+      "scope": "CZE",
+      "model": "logistic",
+      "n": 3,
+      "mae": 2.977532796405,
+      "rmse": 3.331564552166,
+      "bias": 2.977532796405
+    },
+    {
+      "scope": "CZE",
+      "model": "forest",
+      "n": 3,
+      "mae": 5.808721614805,
+      "rmse": 6.508648276249,
+      "bias": 5.808721614805
+    },
+    {
+      "scope": "DEU",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.333333333333,
+      "rmse": 7.549834435271,
+      "bias": 6.333333333333
+    },
+    {
+      "scope": "DEU",
+      "model": "linear",
+      "n": 3,
+      "mae": 17.838095238095,
+      "rmse": 18.37362054612,
+      "bias": 17.838095238095
+    },
+    {
+      "scope": "DEU",
+      "model": "logistic",
+      "n": 3,
+      "mae": 38.952457404072,
+      "rmse": 40.198782566147,
+      "bias": 38.952457404072
+    },
+    {
+      "scope": "DEU",
+      "model": "forest",
+      "n": 3,
+      "mae": 29.491997358386,
+      "rmse": 31.276007070903,
+      "bias": 29.491997358386
+    },
+    {
+      "scope": "DNK",
+      "model": "flat",
+      "n": 3,
+      "mae": 19.666666666667,
+      "rmse": 22.18858565419,
+      "bias": -19.666666666667
+    },
+    {
+      "scope": "DNK",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.433333333333,
+      "rmse": 4.882963580996,
+      "bias": -3.433333333333
+    },
+    {
+      "scope": "DNK",
+      "model": "logistic",
+      "n": 3,
+      "mae": 15.535363441773,
+      "rmse": 15.689763707988,
+      "bias": 15.535363441773
+    },
+    {
+      "scope": "DNK",
+      "model": "forest",
+      "n": 3,
+      "mae": 3.437285943875,
+      "rmse": 4.79915520821,
+      "bias": 3.437285943875
+    },
+    {
+      "scope": "ESP",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.433333333333,
+      "rmse": 6.763381797099,
+      "bias": -5.433333333333
+    },
+    {
+      "scope": "ESP",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.942952380952,
+      "rmse": 3.652874521813,
+      "bias": -2.16219047619
+    },
+    {
+      "scope": "ESP",
+      "model": "logistic",
+      "n": 3,
+      "mae": 8.664726312484,
+      "rmse": 9.600287185249,
+      "bias": 8.664726312484
+    },
+    {
+      "scope": "ESP",
+      "model": "forest",
+      "n": 3,
+      "mae": 12.161459927723,
+      "rmse": 14.186580987643,
+      "bias": 12.161459927723
+    },
+    {
+      "scope": "EST",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.533333333333,
+      "rmse": 7.467261881038,
+      "bias": -6.533333333333
+    },
+    {
+      "scope": "EST",
+      "model": "linear",
+      "n": 3,
+      "mae": 5.435619047619,
+      "rmse": 6.142643726082,
+      "bias": -5.435619047619
+    },
+    {
+      "scope": "EST",
+      "model": "logistic",
+      "n": 3,
+      "mae": 6.617062729256,
+      "rmse": 7.846658504483,
+      "bias": 6.617062729256
+    },
+    {
+      "scope": "EST",
+      "model": "forest",
+      "n": 3,
+      "mae": 6.016118677002,
+      "rmse": 6.945671321461,
+      "bias": 6.016118677002
+    },
+    {
+      "scope": "FIN",
+      "model": "flat",
+      "n": 3,
+      "mae": 15.666666666667,
+      "rmse": 15.926916420534,
+      "bias": -15.666666666667
+    },
+    {
+      "scope": "FIN",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.484126984127,
+      "rmse": 6.153842152885,
+      "bias": -2.471428571429
+    },
+    {
+      "scope": "FIN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 14.974132851694,
+      "rmse": 17.818251223762,
+      "bias": 14.974132851694
+    },
+    {
+      "scope": "FIN",
+      "model": "forest",
+      "n": 3,
+      "mae": 12.11852541764,
+      "rmse": 12.371314169876,
+      "bias": 6.253239861903
+    },
+    {
+      "scope": "FRA",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.0,
+      "rmse": 5.06622805119,
+      "bias": -5.0
+    },
+    {
+      "scope": "FRA",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.652698412698,
+      "rmse": 4.064731110697,
+      "bias": 2.68380952381
+    },
+    {
+      "scope": "FRA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 19.18220025046,
+      "rmse": 21.540203299755,
+      "bias": 19.18220025046
+    },
+    {
+      "scope": "FRA",
+      "model": "forest",
+      "n": 3,
+      "mae": 18.280232341151,
+      "rmse": 20.881236222417,
+      "bias": 18.280232341151
+    },
+    {
+      "scope": "GBR",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.333333333333,
+      "rmse": 8.062257748299,
+      "bias": -6.333333333333
+    },
+    {
+      "scope": "GBR",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.939682539683,
+      "rmse": 2.071849984501,
+      "bias": 1.314285714286
+    },
+    {
+      "scope": "GBR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 19.054205257121,
+      "rmse": 19.907881713926,
+      "bias": 19.054205257121
+    },
+    {
+      "scope": "GBR",
+      "model": "forest",
+      "n": 3,
+      "mae": 16.701597234899,
+      "rmse": 17.758768532894,
+      "bias": 16.701597234899
+    },
+    {
+      "scope": "GRC",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.1,
+      "rmse": 5.164945950024,
+      "bias": -5.1
+    },
+    {
+      "scope": "GRC",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.148476190476,
+      "rmse": 2.474404277008,
+      "bias": -2.148476190476
+    },
+    {
+      "scope": "GRC",
+      "model": "logistic",
+      "n": 3,
+      "mae": 11.699006669176,
+      "rmse": 14.31214094507,
+      "bias": 11.699006669176
+    },
+    {
+      "scope": "GRC",
+      "model": "forest",
+      "n": 3,
+      "mae": 12.574057301584,
+      "rmse": 15.388732298076,
+      "bias": 11.747683437177
+    },
+    {
+      "scope": "HUN",
+      "model": "flat",
+      "n": 3,
+      "mae": 3.733333333333,
+      "rmse": 3.936157178433,
+      "bias": -3.733333333333
+    },
+    {
+      "scope": "HUN",
+      "model": "linear",
+      "n": 3,
+      "mae": 0.849523809524,
+      "rmse": 0.888698505689,
+      "bias": -0.849523809524
+    },
+    {
+      "scope": "HUN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 7.302228096947,
+      "rmse": 8.404440627747,
+      "bias": 7.302228096947
+    },
+    {
+      "scope": "HUN",
+      "model": "forest",
+      "n": 3,
+      "mae": 13.666723646566,
+      "rmse": 15.940833244054,
+      "bias": 13.666723646566
+    },
+    {
+      "scope": "IDN",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.6,
+      "rmse": 8.460890418075,
+      "bias": -6.6
+    },
+    {
+      "scope": "IDN",
+      "model": "linear",
+      "n": 3,
+      "mae": 6.772859904762,
+      "rmse": 8.492186706013,
+      "bias": -6.772859904762
+    },
+    {
+      "scope": "IDN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 47.795117182657,
+      "rmse": 55.517393302929,
+      "bias": 47.795117182657
+    },
+    {
+      "scope": "IDN",
+      "model": "forest",
+      "n": 3,
+      "mae": 5.344538453373,
+      "rmse": 7.214800694466,
+      "bias": -5.330272329497
+    },
+    {
+      "scope": "IND",
+      "model": "flat",
+      "n": 3,
+      "mae": 1.333333333333,
+      "rmse": 1.606237840421,
+      "bias": -1.333333333333
+    },
+    {
+      "scope": "IND",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.358514285714,
+      "rmse": 1.546242819652,
+      "bias": -1.358514285714
+    },
+    {
+      "scope": "IND",
+      "model": "logistic",
+      "n": 3,
+      "mae": 15.862153349992,
+      "rmse": 20.233574146798,
+      "bias": 15.862153349992
+    },
+    {
+      "scope": "IND",
+      "model": "forest",
+      "n": 3,
+      "mae": 1.122860929559,
+      "rmse": 1.230389049032,
+      "bias": 1.122860929559
+    },
+    {
+      "scope": "IRL",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.666666666667,
+      "rmse": 7.702813338861,
+      "bias": -6.666666666667
+    },
+    {
+      "scope": "IRL",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.568253968254,
+      "rmse": 2.713507992172,
+      "bias": -0.371428571429
+    },
+    {
+      "scope": "IRL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 21.887358250816,
+      "rmse": 23.945521855242,
+      "bias": 21.887358250816
+    },
+    {
+      "scope": "IRL",
+      "model": "forest",
+      "n": 3,
+      "mae": 15.402726324945,
+      "rmse": 18.388965998826,
+      "bias": 15.402726324945
+    },
+    {
+      "scope": "ISL",
+      "model": "flat",
+      "n": 3,
+      "mae": 11.666666666667,
+      "rmse": 15.58845726812,
+      "bias": 10.333333333333
+    },
+    {
+      "scope": "ISL",
+      "model": "linear",
+      "n": 3,
+      "mae": 36.91746031746,
+      "rmse": 40.522731412738,
+      "bias": 36.91746031746
+    },
+    {
+      "scope": "ISL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 32.406040531722,
+      "rmse": 35.278916629936,
+      "bias": 32.406040531722
+    },
+    {
+      "scope": "ISL",
+      "model": "forest",
+      "n": 3,
+      "mae": 31.075950130798,
+      "rmse": 36.037205307268,
+      "bias": 31.075950130798
+    },
+    {
+      "scope": "ISR",
+      "model": "flat",
+      "n": 3,
+      "mae": 7.0,
+      "rmse": 7.187952884283,
+      "bias": -7.0
+    },
+    {
+      "scope": "ISR",
+      "model": "linear",
+      "n": 3,
+      "mae": 5.15619047619,
+      "rmse": 5.157786619451,
+      "bias": -5.15619047619
+    },
+    {
+      "scope": "ISR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 17.940656163071,
+      "rmse": 21.143652714468,
+      "bias": 17.940656163071
+    },
+    {
+      "scope": "ISR",
+      "model": "forest",
+      "n": 3,
+      "mae": 13.546726736852,
+      "rmse": 15.826470490513,
+      "bias": 13.546726736852
+    },
+    {
+      "scope": "ITA",
+      "model": "flat",
+      "n": 3,
+      "mae": 2.066666666667,
+      "rmse": 2.691963347943,
+      "bias": -1.4
+    },
+    {
+      "scope": "ITA",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.052571428571,
+      "rmse": 3.493757722053,
+      "bias": 3.052571428571
+    },
+    {
+      "scope": "ITA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 13.835584755817,
+      "rmse": 14.985426142064,
+      "bias": 13.835584755817
+    },
+    {
+      "scope": "ITA",
+      "model": "forest",
+      "n": 3,
+      "mae": 15.545684633203,
+      "rmse": 17.879717926313,
+      "bias": 15.545684633203
+    },
+    {
+      "scope": "JOR",
+      "model": "flat",
+      "n": 3,
+      "mae": 6.933333333333,
+      "rmse": 8.530728769181,
+      "bias": -6.933333333333
+    },
+    {
+      "scope": "JOR",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.419047619048,
+      "rmse": 6.565338793192,
+      "bias": -4.419047619048
+    },
+    {
+      "scope": "JOR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 5.594379453696,
+      "rmse": 6.448055844628,
+      "bias": 2.136044849672
+    },
+    {
+      "scope": "JOR",
+      "model": "forest",
+      "n": 3,
+      "mae": 8.656946813859,
+      "rmse": 13.044731649162,
+      "bias": 8.656946813859
+    },
+    {
+      "scope": "JPN",
+      "model": "flat",
+      "n": 3,
+      "mae": 0.3,
+      "rmse": 0.420317340431,
+      "bias": -0.3
+    },
+    {
+      "scope": "JPN",
+      "model": "linear",
+      "n": 3,
+      "mae": 0.721238095238,
+      "rmse": 0.849109246488,
+      "bias": -0.721238095238
+    },
+    {
+      "scope": "JPN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 1.17523787621,
+      "rmse": 1.310353956989,
+      "bias": 0.806208841572
+    },
+    {
+      "scope": "JPN",
+      "model": "forest",
+      "n": 3,
+      "mae": 7.012434171014,
+      "rmse": 8.086503477953,
+      "bias": 7.012434171014
+    },
+    {
+      "scope": "KOR",
+      "model": "flat",
+      "n": 3,
+      "mae": 1.433333333333,
+      "rmse": 1.558845726812,
+      "bias": 0.5
+    },
+    {
+      "scope": "KOR",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.669523809524,
+      "rmse": 2.082114527837,
+      "bias": 1.669523809524
+    },
+    {
+      "scope": "KOR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 11.230190410782,
+      "rmse": 12.24481035498,
+      "bias": 11.230190410782
+    },
+    {
+      "scope": "KOR",
+      "model": "forest",
+      "n": 3,
+      "mae": 21.227385732258,
+      "rmse": 23.031895099152,
+      "bias": 21.227385732258
+    },
+    {
+      "scope": "LVA",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.9,
+      "rmse": 6.890331390192,
+      "bias": -5.9
+    },
+    {
+      "scope": "LVA",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.730761904762,
+      "rmse": 5.352144193204,
+      "bias": -4.730761904762
+    },
+    {
+      "scope": "LVA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 14.37592657412,
+      "rmse": 16.484617765234,
+      "bias": 14.37592657412
+    },
+    {
+      "scope": "LVA",
+      "model": "forest",
+      "n": 3,
+      "mae": 9.63197687007,
+      "rmse": 11.045876680214,
+      "bias": 9.63197687007
+    },
+    {
+      "scope": "MEX",
+      "model": "flat",
+      "n": 3,
+      "mae": 2.606666666667,
+      "rmse": 3.573550988396,
+      "bias": -2.606666666667
+    },
+    {
+      "scope": "MEX",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.284476190476,
+      "rmse": 3.24485814287,
+      "bias": -2.284476190476
+    },
+    {
+      "scope": "MEX",
+      "model": "logistic",
+      "n": 3,
+      "mae": 1.192599103096,
+      "rmse": 1.883665627543,
+      "bias": -0.975777648055
+    },
+    {
+      "scope": "MEX",
+      "model": "forest",
+      "n": 3,
+      "mae": 1.615681047281,
+      "rmse": 2.370731755384,
+      "bias": -1.09713382291
+    },
+    {
+      "scope": "MYS",
+      "model": "flat",
+      "n": 3,
+      "mae": 3.376666666667,
+      "rmse": 4.091140835187,
+      "bias": -3.376666666667
+    },
+    {
+      "scope": "MYS",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.866666666667,
+      "rmse": 4.504072231511,
+      "bias": -3.866666666667
+    },
+    {
+      "scope": "MYS",
+      "model": "logistic",
+      "n": 3,
+      "mae": 3.121666666579,
+      "rmse": 3.883343705209,
+      "bias": -3.121666666579
+    },
+    {
+      "scope": "MYS",
+      "model": "forest",
+      "n": 3,
+      "mae": 1.941641869607,
+      "rmse": 2.471731345382,
+      "bias": -1.941641869607
+    },
+    {
+      "scope": "NLD",
+      "model": "flat",
+      "n": 3,
+      "mae": 15.0,
+      "rmse": 16.114175953696,
+      "bias": -15.0
+    },
+    {
+      "scope": "NLD",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.100952380952,
+      "rmse": 2.59173848797,
+      "bias": -2.100952380952
+    },
+    {
+      "scope": "NLD",
+      "model": "logistic",
+      "n": 3,
+      "mae": 7.150551686364,
+      "rmse": 7.695209437784,
+      "bias": 7.150551686364
+    },
+    {
+      "scope": "NLD",
+      "model": "forest",
+      "n": 3,
+      "mae": 9.882480370128,
+      "rmse": 10.65871012087,
+      "bias": 9.882480370128
+    },
+    {
+      "scope": "NOR",
+      "model": "flat",
+      "n": 3,
+      "mae": 4.0,
+      "rmse": 4.966554808584,
+      "bias": -4.0
+    },
+    {
+      "scope": "NOR",
+      "model": "linear",
+      "n": 3,
+      "mae": 7.0,
+      "rmse": 7.593857166596,
+      "bias": 7.0
+    },
+    {
+      "scope": "NOR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 2.525398894007,
+      "rmse": 2.907203887068,
+      "bias": 2.525398894007
+    },
+    {
+      "scope": "NOR",
+      "model": "forest",
+      "n": 3,
+      "mae": 6.265186514103,
+      "rmse": 6.677593093765,
+      "bias": 6.265186514103
+    },
+    {
+      "scope": "NZL",
+      "model": "flat",
+      "n": 3,
+      "mae": 9.333333333333,
+      "rmse": 10.360180178613,
+      "bias": 7.333333333333
+    },
+    {
+      "scope": "NZL",
+      "model": "linear",
+      "n": 3,
+      "mae": 11.580952380952,
+      "rmse": 12.226546338772,
+      "bias": 7.447619047619
+    },
+    {
+      "scope": "NZL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 30.571074545714,
+      "rmse": 35.512764615918,
+      "bias": 30.571074545714
+    },
+    {
+      "scope": "NZL",
+      "model": "forest",
+      "n": 3,
+      "mae": 28.130878459628,
+      "rmse": 32.01102956835,
+      "bias": 28.130878459628
+    },
+    {
+      "scope": "PHL",
+      "model": "flat",
+      "n": 3,
+      "mae": 3.67,
+      "rmse": 5.725530543103,
+      "bias": -3.67
+    },
+    {
+      "scope": "PHL",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.596735238095,
+      "rmse": 5.623716851691,
+      "bias": -3.542588571429
+    },
+    {
+      "scope": "PHL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 3.560326727238,
+      "rmse": 5.575502668345,
+      "bias": -3.502348673271
+    },
+    {
+      "scope": "PHL",
+      "model": "forest",
+      "n": 3,
+      "mae": 3.2030801105,
+      "rmse": 5.058796730441,
+      "bias": -3.110263178305
+    },
+    {
+      "scope": "POL",
+      "model": "flat",
+      "n": 3,
+      "mae": 3.133333333333,
+      "rmse": 4.708148963942,
+      "bias": -3.133333333333
+    },
+    {
+      "scope": "POL",
+      "model": "linear",
+      "n": 3,
+      "mae": 2.172571428571,
+      "rmse": 3.297233406366,
+      "bias": -1.851047619048
+    },
+    {
+      "scope": "POL",
+      "model": "logistic",
+      "n": 3,
+      "mae": 11.299656780233,
+      "rmse": 12.411414536182,
+      "bias": 11.299656780233
+    },
+    {
+      "scope": "POL",
+      "model": "forest",
+      "n": 3,
+      "mae": 12.494264876037,
+      "rmse": 13.297797524128,
+      "bias": 12.494264876037
+    },
+    {
+      "scope": "PRT",
+      "model": "flat",
+      "n": 3,
+      "mae": 12.333333333333,
+      "rmse": 12.609520212918,
+      "bias": -12.333333333333
+    },
+    {
+      "scope": "PRT",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.118095238095,
+      "rmse": 3.476871687982,
+      "bias": -3.118095238095
+    },
+    {
+      "scope": "PRT",
+      "model": "logistic",
+      "n": 3,
+      "mae": 10.271260433624,
+      "rmse": 12.264516236708,
+      "bias": 10.271260433624
+    },
+    {
+      "scope": "PRT",
+      "model": "forest",
+      "n": 3,
+      "mae": 10.225930670136,
+      "rmse": 12.427964946704,
+      "bias": 9.742005805495
+    },
+    {
+      "scope": "ROU",
+      "model": "flat",
+      "n": 3,
+      "mae": 2.633333333333,
+      "rmse": 2.696293752543,
+      "bias": 1.3
+    },
+    {
+      "scope": "ROU",
+      "model": "linear",
+      "n": 3,
+      "mae": 4.426285714286,
+      "rmse": 4.916936865169,
+      "bias": 3.222285714286
+    },
+    {
+      "scope": "ROU",
+      "model": "logistic",
+      "n": 3,
+      "mae": 20.478013435128,
+      "rmse": 24.001042550069,
+      "bias": 20.478013435128
+    },
+    {
+      "scope": "ROU",
+      "model": "forest",
+      "n": 3,
+      "mae": 20.845671556094,
+      "rmse": 24.015341918828,
+      "bias": 20.845671556094
+    },
+    {
+      "scope": "RUS",
+      "model": "flat",
+      "n": 3,
+      "mae": 1.536666666667,
+      "rmse": 1.756008731945,
+      "bias": -1.536666666667
+    },
+    {
+      "scope": "RUS",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.476419047619,
+      "rmse": 1.696757680557,
+      "bias": -1.476419047619
+    },
+    {
+      "scope": "RUS",
+      "model": "logistic",
+      "n": 3,
+      "mae": 1.424289554516,
+      "rmse": 1.642665684537,
+      "bias": -1.424289554516
+    },
+    {
+      "scope": "RUS",
+      "model": "forest",
+      "n": 3,
+      "mae": 1.111799814769,
+      "rmse": 1.338148317162,
+      "bias": -1.111799814769
+    },
+    {
+      "scope": "SGP",
+      "model": "flat",
+      "n": 3,
+      "mae": 15.666666666667,
+      "rmse": 17.136705245369,
+      "bias": -15.666666666667
+    },
+    {
+      "scope": "SGP",
+      "model": "linear",
+      "n": 3,
+      "mae": 13.84,
+      "rmse": 14.705584729014,
+      "bias": -13.84
+    },
+    {
+      "scope": "SGP",
+      "model": "logistic",
+      "n": 3,
+      "mae": 15.289907924815,
+      "rmse": 17.661111419257,
+      "bias": 15.289907924815
+    },
+    {
+      "scope": "SGP",
+      "model": "forest",
+      "n": 3,
+      "mae": 4.106557964699,
+      "rmse": 6.154232332663,
+      "bias": 4.065315070377
+    },
+    {
+      "scope": "SVK",
+      "model": "flat",
+      "n": 3,
+      "mae": 2.966666666667,
+      "rmse": 3.470350606687,
+      "bias": -2.966666666667
+    },
+    {
+      "scope": "SVK",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.741777777778,
+      "rmse": 2.076067650364,
+      "bias": -1.492
+    },
+    {
+      "scope": "SVK",
+      "model": "logistic",
+      "n": 3,
+      "mae": 3.448830272334,
+      "rmse": 4.169531565754,
+      "bias": 3.448830272334
+    },
+    {
+      "scope": "SVK",
+      "model": "forest",
+      "n": 3,
+      "mae": 6.04483006068,
+      "rmse": 7.160945510826,
+      "bias": 6.04483006068
+    },
+    {
+      "scope": "SVN",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.166666666667,
+      "rmse": 5.890387649949,
+      "bias": -5.166666666667
+    },
+    {
+      "scope": "SVN",
+      "model": "linear",
+      "n": 3,
+      "mae": 3.826380952381,
+      "rmse": 4.526625121787,
+      "bias": -3.826380952381
+    },
+    {
+      "scope": "SVN",
+      "model": "logistic",
+      "n": 3,
+      "mae": 6.139332846254,
+      "rmse": 7.235617281245,
+      "bias": 5.607387715445
+    },
+    {
+      "scope": "SVN",
+      "model": "forest",
+      "n": 3,
+      "mae": 7.660439578677,
+      "rmse": 8.891297177062,
+      "bias": 7.660439578677
+    },
+    {
+      "scope": "SWE",
+      "model": "flat",
+      "n": 3,
+      "mae": 5.666666666667,
+      "rmse": 5.802298395176,
+      "bias": -5.666666666667
+    },
+    {
+      "scope": "SWE",
+      "model": "linear",
+      "n": 3,
+      "mae": 13.573333333333,
+      "rmse": 15.934256598076,
+      "bias": 13.573333333333
+    },
+    {
+      "scope": "SWE",
+      "model": "logistic",
+      "n": 3,
+      "mae": 21.776940072083,
+      "rmse": 23.020315420795,
+      "bias": 21.776940072083
+    },
+    {
+      "scope": "SWE",
+      "model": "forest",
+      "n": 3,
+      "mae": 14.639088294578,
+      "rmse": 18.016141384066,
+      "bias": 14.639088294578
+    },
+    {
+      "scope": "THA",
+      "model": "flat",
+      "n": 3,
+      "mae": 13.366666666667,
+      "rmse": 14.360478172169,
+      "bias": -13.366666666667
+    },
+    {
+      "scope": "THA",
+      "model": "linear",
+      "n": 3,
+      "mae": 12.97819047619,
+      "rmse": 13.900247290905,
+      "bias": -12.97819047619
+    },
+    {
+      "scope": "THA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 11.30038932443,
+      "rmse": 12.036116872784,
+      "bias": -11.30038932443
+    },
+    {
+      "scope": "THA",
+      "model": "forest",
+      "n": 3,
+      "mae": 9.345939197357,
+      "rmse": 9.718704471425,
+      "bias": -9.345939197357
+    },
+    {
+      "scope": "TUR",
+      "model": "flat",
+      "n": 3,
+      "mae": 12.1,
+      "rmse": 13.630725096878,
+      "bias": -12.1
+    },
+    {
+      "scope": "TUR",
+      "model": "linear",
+      "n": 3,
+      "mae": 11.951419047619,
+      "rmse": 13.413393617807,
+      "bias": -11.951419047619
+    },
+    {
+      "scope": "TUR",
+      "model": "logistic",
+      "n": 3,
+      "mae": 5.606356426216,
+      "rmse": 5.885341160597,
+      "bias": -5.606356426216
+    },
+    {
+      "scope": "TUR",
+      "model": "forest",
+      "n": 3,
+      "mae": 10.100331954989,
+      "rmse": 11.219544791424,
+      "bias": -10.100331954989
+    },
+    {
+      "scope": "USA",
+      "model": "flat",
+      "n": 3,
+      "mae": 2.2,
+      "rmse": 2.204540768505,
+      "bias": -2.2
+    },
+    {
+      "scope": "USA",
+      "model": "linear",
+      "n": 3,
+      "mae": 1.434285714286,
+      "rmse": 1.642210224596,
+      "bias": -1.434285714286
+    },
+    {
+      "scope": "USA",
+      "model": "logistic",
+      "n": 3,
+      "mae": 6.630559731568,
+      "rmse": 8.122949199634,
+      "bias": 6.630559731568
+    },
+    {
+      "scope": "USA",
+      "model": "forest",
+      "n": 3,
+      "mae": 17.028850587773,
+      "rmse": 20.093334990876,
+      "bias": 17.028850587773
+    },
+    {
+      "scope": "ZAF",
+      "model": "flat",
+      "n": 3,
+      "mae": 0.403333333333,
+      "rmse": 0.468294778959,
+      "bias": -0.403333333333
+    },
+    {
+      "scope": "ZAF",
+      "model": "linear",
+      "n": 3,
+      "mae": 0.389952380952,
+      "rmse": 0.447887520805,
+      "bias": -0.389952380952
+    },
+    {
+      "scope": "ZAF",
+      "model": "logistic",
+      "n": 3,
+      "mae": 0.28568661715,
+      "rmse": 0.332542101516,
+      "bias": -0.28568661715
+    },
+    {
+      "scope": "ZAF",
+      "model": "forest",
+      "n": 3,
+      "mae": 0.12073220089,
+      "rmse": 0.152024392886,
+      "bias": 0.12073220089
+    }
+  ],
+  "clusters": [
+    {
+      "code": "ARE",
+      "name": "United Arab Emirates",
+      "cluster": 1
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "cluster": 1
+    },
+    {
+      "code": "AUT",
+      "name": "Austria",
+      "cluster": 2
+    },
+    {
+      "code": "BEL",
+      "name": "Belgium",
+      "cluster": 2
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "cluster": 1
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "cluster": 1
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "cluster": 2
+    },
+    {
+      "code": "CHL",
+      "name": "Chile",
+      "cluster": 1
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "cluster": 2
+    },
+    {
+      "code": "COL",
+      "name": "Colombia",
+      "cluster": 1
+    },
+    {
+      "code": "CRI",
+      "name": "Costa Rica",
+      "cluster": 1
+    },
+    {
+      "code": "CYP",
+      "name": "Cyprus",
+      "cluster": 1
+    },
+    {
+      "code": "CZE",
+      "name": "Czechia",
+      "cluster": 1
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "cluster": 2
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "cluster": 3
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "cluster": 1
+    },
+    {
+      "code": "EST",
+      "name": "Estonia",
+      "cluster": 1
+    },
+    {
+      "code": "FIN",
+      "name": "Finland",
+      "cluster": 3
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "cluster": 2
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "cluster": 2
+    },
+    {
+      "code": "GRC",
+      "name": "Greece",
+      "cluster": 1
+    },
+    {
+      "code": "HRV",
+      "name": "Croatia",
+      "cluster": 1
+    },
+    {
+      "code": "HUN",
+      "name": "Hungary",
+      "cluster": 1
+    },
+    {
+      "code": "IDN",
+      "name": "Indonesia",
+      "cluster": 1
+    },
+    {
+      "code": "IND",
+      "name": "India",
+      "cluster": 1
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "cluster": 2
+    },
+    {
+      "code": "ISL",
+      "name": "Iceland",
+      "cluster": 4
+    },
+    {
+      "code": "ISR",
+      "name": "Israel",
+      "cluster": 1
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "cluster": 1
+    },
+    {
+      "code": "JOR",
+      "name": "Jordan",
+      "cluster": 1
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "cluster": 1
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "cluster": 1
+    },
+    {
+      "code": "LTU",
+      "name": "Lithuania",
+      "cluster": 1
+    },
+    {
+      "code": "LUX",
+      "name": "Luxembourg",
+      "cluster": 2
+    },
+    {
+      "code": "LVA",
+      "name": "Latvia",
+      "cluster": 1
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "cluster": 1
+    },
+    {
+      "code": "MYS",
+      "name": "Malaysia",
+      "cluster": 1
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "cluster": 3
+    },
+    {
+      "code": "NOR",
+      "name": "Norway",
+      "cluster": 4
+    },
+    {
+      "code": "NZL",
+      "name": "New Zealand",
+      "cluster": 1
+    },
+    {
+      "code": "PHL",
+      "name": "Philippines",
+      "cluster": 1
+    },
+    {
+      "code": "POL",
+      "name": "Poland",
+      "cluster": 1
+    },
+    {
+      "code": "PRT",
+      "name": "Portugal",
+      "cluster": 2
+    },
+    {
+      "code": "ROU",
+      "name": "Romania",
+      "cluster": 1
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "cluster": 1
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "cluster": 2
+    },
+    {
+      "code": "SVK",
+      "name": "Slovakia",
+      "cluster": 1
+    },
+    {
+      "code": "SVN",
+      "name": "Slovenia",
+      "cluster": 1
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "cluster": 3
+    },
+    {
+      "code": "THA",
+      "name": "Thailand",
+      "cluster": 1
+    },
+    {
+      "code": "TUR",
+      "name": "Turkey",
+      "cluster": 1
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "cluster": 1
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "cluster": 1
+    }
+  ],
+  "centers": [
+    {
+      "cluster": 1,
+      "n": 36,
+      "y2020": 1.854861111111,
+      "y2021": 3.453277777778,
+      "y2022": 5.5,
+      "y2023": 7.744722222222,
+      "y2024": 8.517777777778,
+      "y2025": 11.777222222222
+    },
+    {
+      "cluster": 2,
+      "n": 11,
+      "y2020": 10.018181818182,
+      "y2021": 18.372727272727,
+      "y2022": 23.545454545455,
+      "y2023": 29.090909090909,
+      "y2024": 31.090909090909,
+      "y2025": 36.090909090909
+    },
+    {
+      "cluster": 3,
+      "n": 4,
+      "y2020": 22.75,
+      "y2021": 34.5,
+      "y2022": 41.25,
+      "y2023": 51.0,
+      "y2024": 53.0,
+      "y2025": 61.75
+    },
+    {
+      "cluster": 4,
+      "n": 2,
+      "y2020": 63.5,
+      "y2021": 78.0,
+      "y2022": 79.0,
+      "y2023": 80.5,
+      "y2024": 67.5,
+      "y2025": 79.5
+    }
+  ],
+  "sensitivity": [
+    {
+      "k": 2,
+      "silhouette": 0.679614261428,
+      "inertia": 35332.474963688896,
+      "ari": 0.81160333541
+    },
+    {
+      "k": 3,
+      "silhouette": 0.643014903898,
+      "inertia": 16197.489723099203,
+      "ari": 0.971211519486
+    },
+    {
+      "k": 4,
+      "silhouette": 0.630666087703,
+      "inertia": 9849.73268846717,
+      "ari": 0.921428743962
+    },
+    {
+      "k": 5,
+      "silhouette": 0.597040884228,
+      "inertia": 7171.94628702857,
+      "ari": 0.754295721202
+    },
+    {
+      "k": 6,
+      "silhouette": 0.441107086737,
+      "inertia": 4995.000896526983,
+      "ari": 0.800006703383
+    }
+  ],
+  "bootstrap": [
+    {
+      "model": "linear",
+      "delta_mae": -0.876549629414,
+      "lower": -2.475778383204,
+      "upper": 0.816901765468,
+      "better": 36,
+      "ties": 0
+    },
+    {
+      "model": "logistic",
+      "delta_mae": 6.016259061757,
+      "lower": 3.190936287344,
+      "upper": 9.035349270207,
+      "better": 21,
+      "ties": 0
+    },
+    {
+      "model": "forest",
+      "delta_mae": 4.149908200043,
+      "lower": 1.698929316202,
+      "upper": 6.643237695432,
+      "better": 21,
+      "ties": 0
+    }
+  ],
+  "fits": [
+    {
+      "code": "ARE",
+      "origin": 2022,
+      "slope": 1.016657142857,
+      "intercept": 4.064476190476,
+      "a": -2.775791909335,
+      "b": 1.027334047939,
+      "logistic_train_rmse": 0.21822564702
+    },
+    {
+      "code": "AUS",
+      "origin": 2022,
+      "slope": 0.882,
+      "intercept": 3.98,
+      "a": -2.931302813738,
+      "b": 0.659728784484,
+      "logistic_train_rmse": 0.260304323689
+    },
+    {
+      "code": "AUT",
+      "origin": 2022,
+      "slope": 4.52,
+      "intercept": 21.233333333333,
+      "a": -1.145701218739,
+      "b": 0.540805579091,
+      "logistic_train_rmse": 2.250686661477
+    },
+    {
+      "code": "BEL",
+      "origin": 2022,
+      "slope": 4.902857142857,
+      "intercept": 22.790476190476,
+      "a": -1.004562890512,
+      "b": 0.606468265474,
+      "logistic_train_rmse": 1.350929430003
+    },
+    {
+      "code": "BRA",
+      "origin": 2022,
+      "slope": 0.247457142857,
+      "intercept": 1.01980952381,
+      "a": -4.345702119755,
+      "b": 0.685910751307,
+      "logistic_train_rmse": 0.140898281898
+    },
+    {
+      "code": "CAN",
+      "origin": 2022,
+      "slope": 1.545714285714,
+      "intercept": 8.414285714286,
+      "a": -2.270305831379,
+      "b": 0.385251252929,
+      "logistic_train_rmse": 0.382374469667
+    },
+    {
+      "code": "CHE",
+      "origin": 2022,
+      "slope": 5.265714285714,
+      "intercept": 25.580952380952,
+      "a": -0.92744204489,
+      "b": 0.506681558165,
+      "logistic_train_rmse": 2.25284244137
+    },
+    {
+      "code": "CHL",
+      "origin": 2022,
+      "slope": 0.096285714286,
+      "intercept": 0.469714285714,
+      "a": -5.145549793306,
+      "b": 0.536459679962,
+      "logistic_train_rmse": 0.026367660448
+    },
+    {
+      "code": "CHN",
+      "origin": 2022,
+      "slope": 4.788571428571,
+      "intercept": 22.438095238095,
+      "a": -0.916505928299,
+      "b": 0.744629177685,
+      "logistic_train_rmse": 1.68396431941
+    },
+    {
+      "code": "COL",
+      "origin": 2022,
+      "slope": 0.407428571429,
+      "intercept": 1.895904761905,
+      "a": -3.782880709643,
+      "b": 0.513657298595,
+      "logistic_train_rmse": 0.060407043404
+    },
+    {
+      "code": "CRI",
+      "origin": 2022,
+      "slope": 1.347714285714,
+      "intercept": 6.006285714286,
+      "a": -2.517641494262,
+      "b": 0.645903737434,
+      "logistic_train_rmse": 0.2740323907
+    },
+    {
+      "code": "CZE",
+      "origin": 2022,
+      "slope": 0.827714285714,
+      "intercept": 3.820952380952,
+      "a": -3.122944971999,
+      "b": 0.456287691578,
+      "logistic_train_rmse": 0.48534093102
+    },
+    {
+      "code": "DEU",
+      "origin": 2022,
+      "slope": 6.571428571429,
+      "intercept": 29.361904761905,
+      "a": -0.674711229763,
+      "b": 0.635043307212,
+      "logistic_train_rmse": 2.953458491362
+    },
+    {
+      "code": "DNK",
+      "origin": 2022,
+      "slope": 8.5,
+      "intercept": 37.233333333333,
+      "a": -0.300316601761,
+      "b": 0.688995086154,
+      "logistic_train_rmse": 4.298065149375
+    },
+    {
+      "code": "ESP",
+      "origin": 2022,
+      "slope": 1.839142857143,
+      "intercept": 8.492857142857,
+      "a": -2.243213792434,
+      "b": 0.49543656162,
+      "logistic_train_rmse": 0.824998310831
+    },
+    {
+      "code": "EST",
+      "origin": 2022,
+      "slope": 1.021714285714,
+      "intercept": 4.454285714286,
+      "a": -2.843204946755,
+      "b": 0.639550023652,
+      "logistic_train_rmse": 0.238798878388
+    },
+    {
+      "code": "FIN",
+      "origin": 2022,
+      "slope": 7.628571428571,
+      "intercept": 35.938095238095,
+      "a": -0.384708636425,
+      "b": 0.606818694742,
+      "logistic_train_rmse": 2.365987436972
+    },
+    {
+      "code": "FRA",
+      "origin": 2022,
+      "slope": 4.137142857143,
+      "intercept": 19.409523809524,
+      "a": -1.279400652159,
+      "b": 0.517622050004,
+      "logistic_train_rmse": 2.045542329195
+    },
+    {
+      "code": "GBR",
+      "origin": 2022,
+      "slope": 4.414285714286,
+      "intercept": 20.819047619048,
+      "a": -1.175827838341,
+      "b": 0.533142813606,
+      "logistic_train_rmse": 1.807266864723
+    },
+    {
+      "code": "GRC",
+      "origin": 2022,
+      "slope": 1.728857142857,
+      "intercept": 7.39380952381,
+      "a": -2.353759493166,
+      "b": 0.590345382471,
+      "logistic_train_rmse": 1.002427195651
+    },
+    {
+      "code": "HUN",
+      "origin": 2022,
+      "slope": 1.637142857143,
+      "intercept": 8.209523809524,
+      "a": -2.298484007175,
+      "b": 0.426333072736,
+      "logistic_train_rmse": 0.596522810215
+    },
+    {
+      "code": "IDN",
+      "origin": 2022,
+      "slope": 0.212237428571,
+      "intercept": 0.802665238095,
+      "a": -4.255193010376,
+      "b": 2.340102791108,
+      "logistic_train_rmse": 0.035182088436
+    },
+    {
+      "code": "IND",
+      "origin": 2022,
+      "slope": 0.230885714286,
+      "intercept": 0.913047619048,
+      "a": -4.254725684506,
+      "b": 1.236694689686,
+      "logistic_train_rmse": 0.014720913004
+    },
+    {
+      "code": "IRL",
+      "origin": 2022,
+      "slope": 4.368571428571,
+      "intercept": 19.558095238095,
+      "a": -1.210732508898,
+      "b": 0.617150164697,
+      "logistic_train_rmse": 1.091416819604
+    },
+    {
+      "code": "ISL",
+      "origin": 2022,
+      "slope": 12.885714285714,
+      "intercept": 74.047619047619,
+      "a": 1.168317012883,
+      "b": 0.630340007513,
+      "logistic_train_rmse": 5.28023823322
+    },
+    {
+      "code": "ISR",
+      "origin": 2022,
+      "slope": 2.157142857143,
+      "intercept": 9.529523809524,
+      "a": -1.981926159333,
+      "b": 0.702194680721,
+      "logistic_train_rmse": 0.382791037005
+    },
+    {
+      "code": "ITA",
+      "origin": 2022,
+      "slope": 2.010571428571,
+      "intercept": 8.931428571429,
+      "a": -2.209536214296,
+      "b": 0.49944103566,
+      "logistic_train_rmse": 1.518126718968
+    },
+    {
+      "code": "JOR",
+      "origin": 2022,
+      "slope": 1.314285714286,
+      "intercept": 7.085714285714,
+      "a": -2.451311121907,
+      "b": 0.389532645522,
+      "logistic_train_rmse": 1.09911355803
+    },
+    {
+      "code": "JPN",
+      "origin": 2022,
+      "slope": 0.233428571429,
+      "intercept": 1.911904761905,
+      "a": -3.764329049067,
+      "b": 0.26966947175,
+      "logistic_train_rmse": 0.47822735676
+    },
+    {
+      "code": "KOR",
+      "origin": 2022,
+      "slope": 1.442857142857,
+      "intercept": 7.88380952381,
+      "a": -2.280437621659,
+      "b": 0.438424133842,
+      "logistic_train_rmse": 1.109541044739
+    },
+    {
+      "code": "LVA",
+      "origin": 2022,
+      "slope": 1.470571428571,
+      "intercept": 6.328095238095,
+      "a": -2.43242592932,
+      "b": 0.716571737538,
+      "logistic_train_rmse": 0.308503699809
+    },
+    {
+      "code": "MEX",
+      "origin": 2022,
+      "slope": 0.187857142857,
+      "intercept": 0.906476190476,
+      "a": -4.571410347805,
+      "b": 0.441835432152,
+      "logistic_train_rmse": 0.080685069231
+    },
+    {
+      "code": "MYS",
+      "origin": 2022,
+      "slope": -0.272285714286,
+      "intercept": 0.064285714286,
+      "a": -4.892063356616,
+      "b": 6.66356126971e-20,
+      "logistic_train_rmse": 0.581599805135
+    },
+    {
+      "code": "NLD",
+      "origin": 2022,
+      "slope": 6.325714285714,
+      "intercept": 35.247619047619,
+      "a": -0.525481661642,
+      "b": 0.410758899166,
+      "logistic_train_rmse": 2.62655672599
+    },
+    {
+      "code": "NOR",
+      "origin": 2022,
+      "slope": 10.857142857143,
+      "intercept": 92.809523809524,
+      "a": 2.083861925106,
+      "b": 0.530453333071,
+      "logistic_train_rmse": 3.134911252273
+    },
+    {
+      "code": "NZL",
+      "origin": 2022,
+      "slope": 3.314285714286,
+      "intercept": 17.485714285714,
+      "a": -1.281133484635,
+      "b": 0.582146607893,
+      "logistic_train_rmse": 2.492723108487
+    },
+    {
+      "code": "PHL",
+      "origin": 2022,
+      "slope": 0.036191428571,
+      "intercept": 0.205028571429,
+      "a": -6.235503777825,
+      "b": 0.234306090573,
+      "logistic_train_rmse": 0.059100324498
+    },
+    {
+      "code": "POL",
+      "origin": 2022,
+      "slope": 1.138285714286,
+      "intercept": 4.905714285714,
+      "a": -2.742761059822,
+      "b": 0.647610136491,
+      "logistic_train_rmse": 0.259615748726
+    },
+    {
+      "code": "PRT",
+      "origin": 2022,
+      "slope": 4.488571428571,
+      "intercept": 22.238095238095,
+      "a": -1.142589646713,
+      "b": 0.459174454611,
+      "logistic_train_rmse": 2.020497723041
+    },
+    {
+      "code": "ROU",
+      "origin": 2022,
+      "slope": 1.728285714286,
+      "intercept": 7.465714285714,
+      "a": -2.296668583409,
+      "b": 0.649994638517,
+      "logistic_train_rmse": 0.317382382726
+    },
+    {
+      "code": "RUS",
+      "origin": 2022,
+      "slope": 0.023414285714,
+      "intercept": 0.143419047619,
+      "a": -6.530688354143,
+      "b": 0.245402985283,
+      "logistic_train_rmse": 0.017792610479
+    },
+    {
+      "code": "SGP",
+      "origin": 2022,
+      "slope": 2.64,
+      "intercept": 11.546666666667,
+      "a": -1.728018392877,
+      "b": 0.774885126862,
+      "logistic_train_rmse": 0.545014649336
+    },
+    {
+      "code": "SVK",
+      "origin": 2022,
+      "slope": 0.784,
+      "intercept": 3.606666666667,
+      "a": -3.173856374515,
+      "b": 0.466138725315,
+      "logistic_train_rmse": 0.474203846445
+    },
+    {
+      "code": "SVN",
+      "origin": 2022,
+      "slope": 1.122285714286,
+      "intercept": 5.295714285714,
+      "a": -2.701942057018,
+      "b": 0.526972117101,
+      "logistic_train_rmse": 0.556308898068
+    },
+    {
+      "code": "SWE",
+      "origin": 2022,
+      "slope": 10.62,
+      "intercept": 52.0,
+      "a": 0.278026603367,
+      "b": 0.64332714802,
+      "logistic_train_rmse": 3.382994080172
+    },
+    {
+      "code": "THA",
+      "origin": 2022,
+      "slope": 0.357142857143,
+      "intercept": 1.97419047619,
+      "a": -3.814079711326,
+      "b": 0.345702207152,
+      "logistic_train_rmse": 0.266050784935
+    },
+    {
+      "code": "TUR",
+      "origin": 2022,
+      "slope": 0.237314285714,
+      "intercept": 0.973952380952,
+      "a": -4.319478585631,
+      "b": 0.830959963158,
+      "logistic_train_rmse": 0.030335425884
+    },
+    {
+      "code": "USA",
+      "origin": 2022,
+      "slope": 1.125714285714,
+      "intercept": 6.214285714286,
+      "a": -2.530938995423,
+      "b": 0.434883023556,
+      "logistic_train_rmse": 0.58023305031
+    },
+    {
+      "code": "ZAF",
+      "origin": 2022,
+      "slope": 0.021714285714,
+      "intercept": 0.139952380952,
+      "a": -6.461351862028,
+      "b": 0.292446514907,
+      "logistic_train_rmse": 0.015644579109
+    },
+    {
+      "code": "ARE",
+      "origin": 2025,
+      "slope": 1.577142857143,
+      "intercept": 9.01619047619,
+      "a": -2.281670984851,
+      "b": 0.297835361556,
+      "logistic_train_rmse": 1.145243298035
+    },
+    {
+      "code": "AUS",
+      "origin": 2025,
+      "slope": 2.968571428571,
+      "intercept": 15.218095238095,
+      "a": -1.650433494902,
+      "b": 0.389300230162,
+      "logistic_train_rmse": 1.550536872024
+    },
+    {
+      "code": "AUT",
+      "origin": 2025,
+      "slope": 3.557142857143,
+      "intercept": 31.142857142857,
+      "a": -0.785916940581,
+      "b": 0.197111889039,
+      "logistic_train_rmse": 3.152260778814
+    },
+    {
+      "code": "BEL",
+      "origin": 2025,
+      "slope": 7.285714285714,
+      "intercept": 48.714285714286,
+      "a": -0.022134799573,
+      "b": 0.340560721021,
+      "logistic_train_rmse": 4.414757541676
+    },
+    {
+      "code": "BRA",
+      "origin": 2025,
+      "slope": 1.784,
+      "intercept": 7.906666666667,
+      "a": -2.26709515676,
+      "b": 0.585694119149,
+      "logistic_train_rmse": 0.504245349585
+    },
+    {
+      "code": "CAN",
+      "origin": 2025,
+      "slope": 1.98,
+      "intercept": 15.133333333333,
+      "a": -1.736907516301,
+      "b": 0.189034570026,
+      "logistic_train_rmse": 2.757960340781
+    },
+    {
+      "code": "CHE",
+      "origin": 2025,
+      "slope": 3.4,
+      "intercept": 34.333333333333,
+      "a": -0.642534716722,
+      "b": 0.172300254275,
+      "logistic_train_rmse": 2.646766128439
+    },
+    {
+      "code": "CHL",
+      "origin": 2025,
+      "slope": 0.702285714286,
+      "intercept": 3.079047619048,
+      "a": -3.175139224487,
+      "b": 0.7167698818,
+      "logistic_train_rmse": 0.12209326324
+    },
+    {
+      "code": "CHN",
+      "origin": 2025,
+      "slope": 9.757142857143,
+      "intercept": 56.009523809524,
+      "a": 0.298606452195,
+      "b": 0.461733715376,
+      "logistic_train_rmse": 3.819444036162
+    },
+    {
+      "code": "COL",
+      "origin": 2025,
+      "slope": 1.89,
+      "intercept": 8.986666666667,
+      "a": -2.151645788483,
+      "b": 0.508528766147,
+      "logistic_train_rmse": 0.515634953266
+    },
+    {
+      "code": "CRI",
+      "origin": 2025,
+      "slope": 3.117142857143,
+      "intercept": 17.07619047619,
+      "a": -1.503280558783,
+      "b": 0.367001118528,
+      "logistic_train_rmse": 1.10030337836
+    },
+    {
+      "code": "CZE",
+      "origin": 2025,
+      "slope": 1.431428571429,
+      "intercept": 8.861904761905,
+      "a": -2.232291541889,
+      "b": 0.313401729446,
+      "logistic_train_rmse": 0.27303673388
+    },
+    {
+      "code": "DEU",
+      "origin": 2025,
+      "slope": 1.571428571429,
+      "intercept": 28.095238095238,
+      "a": -0.943795737605,
+      "b": 0.081684431274,
+      "logistic_train_rmse": 5.223760271888
+    },
+    {
+      "code": "DNK",
+      "origin": 2025,
+      "slope": 9.885714285714,
+      "intercept": 68.380952380952,
+      "a": 0.774626606721,
+      "b": 0.42447304341,
+      "logistic_train_rmse": 3.71464820311
+    },
+    {
+      "code": "ESP",
+      "origin": 2025,
+      "slope": 2.62,
+      "intercept": 17.166666666667,
+      "a": -1.49272611485,
+      "b": 0.295933719673,
+      "logistic_train_rmse": 1.618408195431
+    },
+    {
+      "code": "EST",
+      "origin": 2025,
+      "slope": 2.851428571429,
+      "intercept": 14.828571428571,
+      "a": -1.616226305557,
+      "b": 0.435763521278,
+      "logistic_train_rmse": 0.779701110999
+    },
+    {
+      "code": "FIN",
+      "origin": 2025,
+      "slope": 7.657142857143,
+      "intercept": 60.47619047619,
+      "a": 0.436725034835,
+      "b": 0.320749723947,
+      "logistic_train_rmse": 4.828416364013
+    },
+    {
+      "code": "FRA",
+      "origin": 2025,
+      "slope": 2.885714285714,
+      "intercept": 27.714285714286,
+      "a": -0.954710042435,
+      "b": 0.168871003348,
+      "logistic_train_rmse": 2.138057968802
+    },
+    {
+      "code": "GBR",
+      "origin": 2025,
+      "slope": 4.228571428571,
+      "intercept": 33.238095238095,
+      "a": -0.661954806197,
+      "b": 0.244632234454,
+      "logistic_train_rmse": 1.713265509118
+    },
+    {
+      "code": "GRC",
+      "origin": 2025,
+      "slope": 2.197142857143,
+      "intercept": 14.909523809524,
+      "a": -1.727364406633,
+      "b": 0.237274061476,
+      "logistic_train_rmse": 1.671178383653
+    },
+    {
+      "code": "HUN",
+      "origin": 2025,
+      "slope": 1.825714285714,
+      "intercept": 14.114285714286,
+      "a": -1.778634324281,
+      "b": 0.206727939984,
+      "logistic_train_rmse": 0.597059867914
+    },
+    {
+      "code": "IDN",
+      "origin": 2025,
+      "slope": 2.724428571429,
+      "intercept": 11.080571428571,
+      "a": -1.729296119917,
+      "b": 0.936590167404,
+      "logistic_train_rmse": 0.291368919677
+    },
+    {
+      "code": "IND",
+      "origin": 2025,
+      "slope": 0.719142857143,
+      "intercept": 3.48619047619,
+      "a": -3.201371468248,
+      "b": 0.444519916457,
+      "logistic_train_rmse": 0.342025385093
+    },
+    {
+      "code": "IRL",
+      "origin": 2025,
+      "slope": 4.714285714286,
+      "intercept": 33.685714285714,
+      "a": -0.6553162813,
+      "b": 0.266712793019,
+      "logistic_train_rmse": 3.082806476435
+    },
+    {
+      "code": "ISL",
+      "origin": 2025,
+      "slope": -0.828571428571,
+      "intercept": 59.095238095238,
+      "a": 0.454323398339,
+      "b": 2.89453529809e-21,
+      "logistic_train_rmse": 10.414999866645
+    },
+    {
+      "code": "ISR",
+      "origin": 2025,
+      "slope": 3.808571428571,
+      "intercept": 22.604761904762,
+      "a": -1.20311479554,
+      "b": 0.309866955967,
+      "logistic_train_rmse": 2.218709235715
+    },
+    {
+      "code": "ITA",
+      "origin": 2025,
+      "slope": 1.14,
+      "intercept": 11.433333333333,
+      "a": -2.027751603026,
+      "b": 0.145186660912,
+      "logistic_train_rmse": 1.73075911582
+    },
+    {
+      "code": "JOR",
+      "origin": 2025,
+      "slope": 2.582857142857,
+      "intercept": 16.390476190476,
+      "a": -1.619205733371,
+      "b": 0.259284155482,
+      "logistic_train_rmse": 3.909357077483
+    },
+    {
+      "code": "JPN",
+      "origin": 2025,
+      "slope": 0.475714285714,
+      "intercept": 3.534285714286,
+      "a": -3.325054801261,
+      "b": 0.175031216055,
+      "logistic_train_rmse": 0.660576910099
+    },
+    {
+      "code": "KOR",
+      "origin": 2025,
+      "slope": 1.288571428571,
+      "intercept": 10.838095238095,
+      "a": -2.107160831724,
+      "b": 0.167495196819,
+      "logistic_train_rmse": 1.757315526082
+    },
+    {
+      "code": "LVA",
+      "origin": 2025,
+      "slope": 3.12,
+      "intercept": 17.233333333333,
+      "a": -1.473609374354,
+      "b": 0.378551100985,
+      "logistic_train_rmse": 1.091839089255
+    },
+    {
+      "code": "MEX",
+      "origin": 2025,
+      "slope": 1.067142857143,
+      "intercept": 4.822857142857,
+      "a": -2.618429698414,
+      "b": 0.888440911313,
+      "logistic_train_rmse": 0.469918761502
+    },
+    {
+      "code": "MYS",
+      "origin": 2025,
+      "slope": 1.250571428571,
+      "intercept": 5.211428571429,
+      "a": -2.587809774495,
+      "b": 0.83883407771,
+      "logistic_train_rmse": 0.070010018515
+    },
+    {
+      "code": "NLD",
+      "origin": 2025,
+      "slope": 6.6,
+      "intercept": 56.333333333333,
+      "a": 0.277545230509,
+      "b": 0.286031626849,
+      "logistic_train_rmse": 1.173616217721
+    },
+    {
+      "code": "NOR",
+      "origin": 2025,
+      "slope": 3.685714285714,
+      "intercept": 97.380952380952,
+      "a": 3.171272251018,
+      "b": 0.394734055689,
+      "logistic_train_rmse": 1.86391596289
+    },
+    {
+      "code": "NZL",
+      "origin": 2025,
+      "slope": 0.994285714286,
+      "intercept": 17.485714285714,
+      "a": -1.584038839421,
+      "b": 0.061106970622,
+      "logistic_train_rmse": 7.509563301743
+    },
+    {
+      "code": "PHL",
+      "origin": 2025,
+      "slope": 1.497142857143,
+      "intercept": 5.739523809524,
+      "a": -2.197306539734,
+      "b": 2.126458221972,
+      "logistic_train_rmse": 0.119234121675
+    },
+    {
+      "code": "POL",
+      "origin": 2025,
+      "slope": 2.008571428571,
+      "intercept": 11.438095238095,
+      "a": -1.920619941003,
+      "b": 0.377349457171,
+      "logistic_train_rmse": 1.265757942226
+    },
+    {
+      "code": "PRT",
+      "origin": 2025,
+      "slope": 4.971428571429,
+      "intercept": 38.761904761905,
+      "a": -0.429855505663,
+      "b": 0.256027411317,
+      "logistic_train_rmse": 2.07102725871
+    },
+    {
+      "code": "ROU",
+      "origin": 2025,
+      "slope": 0.525714285714,
+      "intercept": 8.047619047619,
+      "a": -2.46570086277,
+      "b": 0.066642877336,
+      "logistic_train_rmse": 2.462399453079
+    },
+    {
+      "code": "RUS",
+      "origin": 2025,
+      "slope": 0.485142857143,
+      "intercept": 2.10619047619,
+      "a": -3.706852433842,
+      "b": 0.518884394135,
+      "logistic_train_rmse": 0.516057196817
+    },
+    {
+      "code": "SGP",
+      "origin": 2025,
+      "slope": 7.305714285714,
+      "intercept": 37.880952380952,
+      "a": -0.394687388542,
+      "b": 0.472090840142,
+      "logistic_train_rmse": 2.700346965012
+    },
+    {
+      "code": "SVK",
+      "origin": 2025,
+      "slope": 1.194285714286,
+      "intercept": 7.819047619048,
+      "a": -2.387941479172,
+      "b": 0.27783387971,
+      "logistic_train_rmse": 0.875864579855
+    },
+    {
+      "code": "SVN",
+      "origin": 2025,
+      "slope": 2.205714285714,
+      "intercept": 13.380952380952,
+      "a": -1.793531709132,
+      "b": 0.312670818629,
+      "logistic_train_rmse": 1.669413921922
+    },
+    {
+      "code": "SWE",
+      "origin": 2025,
+      "slope": 5.6,
+      "intercept": 65.333333333333,
+      "a": 0.635295518752,
+      "b": 0.229779825244,
+      "logistic_train_rmse": 4.336362460284
+    },
+    {
+      "code": "THA",
+      "origin": 2025,
+      "slope": 4.388571428571,
+      "intercept": 19.571428571429,
+      "a": -1.200695773785,
+      "b": 0.632527346358,
+      "logistic_train_rmse": 1.637406464732
+    },
+    {
+      "code": "TUR",
+      "origin": 2025,
+      "slope": 4.170285714286,
+      "intercept": 17.482380952381,
+      "a": -1.263685063055,
+      "b": 0.787158419053,
+      "logistic_train_rmse": 0.918458028779
+    },
+    {
+      "code": "USA",
+      "origin": 2025,
+      "slope": 1.611428571429,
+      "intercept": 11.428571428571,
+      "a": -2.049743560475,
+      "b": 0.208515094698,
+      "logistic_train_rmse": 1.408238687629
+    },
+    {
+      "code": "ZAF",
+      "origin": 2025,
+      "slope": 0.154171428571,
+      "intercept": 0.731428571429,
+      "a": -4.718585662507,
+      "b": 0.529740996955,
+      "logistic_train_rmse": 0.018770664431
+    }
+  ],
+  "training": [
+    {
+      "origin": 2022,
+      "horizon": 1,
+      "examples": 397
+    },
+    {
+      "origin": 2022,
+      "horizon": 2,
+      "examples": 344
+    },
+    {
+      "origin": 2022,
+      "horizon": 3,
+      "examples": 294
+    },
+    {
+      "origin": 2025,
+      "horizon": 1,
+      "examples": 566
+    }
+  ],
+  "leave_one_out": [
+    {
+      "excluded": "ARE",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.582847222222,
+      "rmse": 9.026049992783
+    },
+    {
+      "excluded": "ARE",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.69424011045,
+      "rmse": 9.185233770045
+    },
+    {
+      "excluded": "ARE",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.174898260412,
+      "rmse": 17.839681881625
+    },
+    {
+      "excluded": "ARE",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.541329811827,
+      "rmse": 14.813423057731
+    },
+    {
+      "excluded": "AUS",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.455069444444,
+      "rmse": 8.960592467081
+    },
+    {
+      "excluded": "AUS",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.573675031085,
+      "rmse": 9.131409195888
+    },
+    {
+      "excluded": "AUS",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.621467752259,
+      "rmse": 18.401871130574
+    },
+    {
+      "excluded": "AUS",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.727417962322,
+      "rmse": 14.957952802251
+    },
+    {
+      "excluded": "AUT",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.501597222222,
+      "rmse": 8.987842598941
+    },
+    {
+      "excluded": "AUT",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.639332438492,
+      "rmse": 9.166188423634
+    },
+    {
+      "excluded": "AUT",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.313903758262,
+      "rmse": 18.132403496738
+    },
+    {
+      "excluded": "AUT",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.517485041284,
+      "rmse": 14.739175303357
+    },
+    {
+      "excluded": "BEL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.265486111111,
+      "rmse": 8.702054873866
+    },
+    {
+      "excluded": "BEL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.508095666005,
+      "rmse": 9.062463304811
+    },
+    {
+      "excluded": "BEL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.488142342865,
+      "rmse": 18.288140234545
+    },
+    {
+      "excluded": "BEL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.677146481703,
+      "rmse": 14.924673764926
+    },
+    {
+      "excluded": "BRA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.509930555556,
+      "rmse": 8.99513344506
+    },
+    {
+      "excluded": "BRA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.621676221561,
+      "rmse": 9.157109193729
+    },
+    {
+      "excluded": "BRA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.738742075034,
+      "rmse": 18.437038259347
+    },
+    {
+      "excluded": "BRA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.782712977526,
+      "rmse": 14.98195088655
+    },
+    {
+      "excluded": "CAN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.525902777778,
+      "rmse": 9.00299305941
+    },
+    {
+      "excluded": "CAN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.644385348545,
+      "rmse": 9.170604685663
+    },
+    {
+      "excluded": "CAN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.649245398411,
+      "rmse": 18.401846331553
+    },
+    {
+      "excluded": "CAN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.502409410785,
+      "rmse": 14.732393342756
+    },
+    {
+      "excluded": "CHE",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.515486111111,
+      "rmse": 8.997881425029
+    },
+    {
+      "excluded": "CHE",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.604444872354,
+      "rmse": 9.141279952126
+    },
+    {
+      "excluded": "CHE",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.308636725356,
+      "rmse": 18.133755610108
+    },
+    {
+      "excluded": "CHE",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.464560013919,
+      "rmse": 14.678836264187
+    },
+    {
+      "excluded": "CHL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.577638888889,
+      "rmse": 9.024917974389
+    },
+    {
+      "excluded": "CHL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.68412542791,
+      "rmse": 9.182345682085
+    },
+    {
+      "excluded": "CHL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.741587404368,
+      "rmse": 18.437235248195
+    },
+    {
+      "excluded": "CHL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.842915369534,
+      "rmse": 14.990458566391
+    },
+    {
+      "excluded": "CHN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.251597222222,
+      "rmse": 8.629933894751
+    },
+    {
+      "excluded": "CHN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.419603602513,
+      "rmse": 8.944326968264
+    },
+    {
+      "excluded": "CHN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.410361634729,
+      "rmse": 18.251463249498
+    },
+    {
+      "excluded": "CHN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.758466960742,
+      "rmse": 14.96832119285
+    },
+    {
+      "excluded": "COL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.511319444444,
+      "rmse": 8.994809189811
+    },
+    {
+      "excluded": "COL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.627149237434,
+      "rmse": 9.15950115472
+    },
+    {
+      "excluded": "COL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.739848151081,
+      "rmse": 18.437011547703
+    },
+    {
+      "excluded": "COL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.816172526083,
+      "rmse": 14.988702407936
+    },
+    {
+      "excluded": "CRI",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.479375,
+      "rmse": 8.972809737386
+    },
+    {
+      "excluded": "CRI",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.607516300926,
+      "rmse": 9.151144272664
+    },
+    {
+      "excluded": "CRI",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.546527781818,
+      "rmse": 18.356893304823
+    },
+    {
+      "excluded": "CRI",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.684849140289,
+      "rmse": 14.928092435843
+    },
+    {
+      "excluded": "CZE",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.539791666667,
+      "rmse": 9.011812965029
+    },
+    {
+      "excluded": "CZE",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.677821856481,
+      "rmse": 9.181071846779
+    },
+    {
+      "excluded": "CZE",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.692274192285,
+      "rmse": 18.431265743411
+    },
+    {
+      "excluded": "CZE",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.728057920569,
+      "rmse": 14.961069562196
+    },
+    {
+      "excluded": "DEU",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.480763888889,
+      "rmse": 8.964245839569
+    },
+    {
+      "excluded": "DEU",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.34627026918,
+      "rmse": 8.796016278721
+    },
+    {
+      "excluded": "DEU",
+      "model": "logistic",
+      "n": 144,
+      "mae": 11.942796596292,
+      "rmse": 17.500780895654
+    },
+    {
+      "excluded": "DEU",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.234656342578,
+      "rmse": 14.294657219744
+    },
+    {
+      "excluded": "DNK",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.202986111111,
+      "rmse": 8.443237473137
+    },
+    {
+      "excluded": "DNK",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.646369475529,
+      "rmse": 9.160037655337
+    },
+    {
+      "excluded": "DNK",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.430652720507,
+      "rmse": 18.297930989912
+    },
+    {
+      "excluded": "DNK",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.77746283038,
+      "rmse": 14.974522480579
+    },
+    {
+      "excluded": "ESP",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.499513888889,
+      "rmse": 8.977316824147
+    },
+    {
+      "excluded": "ESP",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.65658574537,
+      "rmse": 9.171970155641
+    },
+    {
+      "excluded": "ESP",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.573790994034,
+      "rmse": 18.385393058378
+    },
+    {
+      "excluded": "ESP",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.595709205716,
+      "rmse": 14.850025490732
+    },
+    {
+      "excluded": "EST",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.476597222222,
+      "rmse": 8.965686633245
+    },
+    {
+      "excluded": "EST",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.604655189815,
+      "rmse": 9.1442299362
+    },
+    {
+      "excluded": "EST",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.616450652018,
+      "rmse": 18.402719457145
+    },
+    {
+      "excluded": "EST",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.72373714844,
+      "rmse": 14.956975149319
+    },
+    {
+      "excluded": "FIN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.286319444444,
+      "rmse": 8.732724732293
+    },
+    {
+      "excluded": "FIN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.624477941138,
+      "rmse": 9.144073072164
+    },
+    {
+      "excluded": "FIN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.442345024467,
+      "rmse": 18.257283921479
+    },
+    {
+      "excluded": "FIN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.596603674677,
+      "rmse": 14.88380412104
+    },
+    {
+      "excluded": "FRA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.508541666667,
+      "rmse": 9.000582272831
+    },
+    {
+      "excluded": "FRA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.641799369709,
+      "rmse": 9.168359548601
+    },
+    {
+      "excluded": "FRA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.354676953659,
+      "rmse": 18.173511914995
+    },
+    {
+      "excluded": "FRA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.468234780437,
+      "rmse": 14.684423006456
+    },
+    {
+      "excluded": "GBR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.480763888889,
+      "rmse": 8.954944824261
+    },
+    {
+      "excluded": "GBR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.677487200397,
+      "rmse": 9.18224360251
+    },
+    {
+      "excluded": "GBR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.35734351602,
+      "rmse": 18.212249940764
+    },
+    {
+      "excluded": "GBR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.501123011817,
+      "rmse": 14.769761874585
+    },
+    {
+      "excluded": "GRC",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.506458333333,
+      "rmse": 8.999413291061
+    },
+    {
+      "excluded": "GRC",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.673137332672,
+      "rmse": 9.180167220554
+    },
+    {
+      "excluded": "GRC",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.510576819936,
+      "rmse": 18.32144501405
+    },
+    {
+      "excluded": "GRC",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.587113427094,
+      "rmse": 14.825064880406
+    },
+    {
+      "excluded": "HUN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.534930555556,
+      "rmse": 9.012348511595
+    },
+    {
+      "excluded": "HUN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.700198840608,
+      "rmse": 9.186216419366
+    },
+    {
+      "excluded": "HUN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.602176373524,
+      "rmse": 18.397587835266
+    },
+    {
+      "excluded": "HUN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.564349544907,
+      "rmse": 14.812906292053
+    },
+    {
+      "excluded": "IDN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.475208333333,
+      "rmse": 8.94727973092
+    },
+    {
+      "excluded": "IDN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.576796005291,
+      "rmse": 9.104975758421
+    },
+    {
+      "excluded": "IDN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 11.758574517572,
+      "rmse": 16.605140453221
+    },
+    {
+      "excluded": "IDN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.737728403099,
+      "rmse": 14.954320773802
+    },
+    {
+      "excluded": "IND",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.584930555556,
+      "rmse": 9.027261681829
+    },
+    {
+      "excluded": "IND",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.689594872354,
+      "rmse": 9.184400700759
+    },
+    {
+      "excluded": "IND",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.423844597419,
+      "rmse": 18.204770740921
+    },
+    {
+      "excluded": "IND",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.825680018178,
+      "rmse": 14.989483509646
+    },
+    {
+      "excluded": "IRL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.473819444444,
+      "rmse": 8.961534040616
+    },
+    {
+      "excluded": "IRL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.664391962302,
+      "rmse": 9.178759584378
+    },
+    {
+      "excluded": "IRL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.298319495318,
+      "rmse": 18.110693225303
+    },
+    {
+      "excluded": "IRL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.528182822441,
+      "rmse": 14.75368693273
+    },
+    {
+      "excluded": "ISL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.369652777778,
+      "rmse": 8.745439009691
+    },
+    {
+      "excluded": "ISL",
+      "model": "linear",
+      "n": 144,
+      "mae": 4.948783496693,
+      "rmse": 7.084686368101
+    },
+    {
+      "excluded": "ISL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.079180281133,
+      "rmse": 17.720428474402
+    },
+    {
+      "excluded": "ISL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.201657326486,
+      "rmse": 14.059172016116
+    },
+    {
+      "excluded": "ISR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.466875,
+      "rmse": 8.970441158791
+    },
+    {
+      "excluded": "ISR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.610476618386,
+      "rmse": 9.156899133061
+    },
+    {
+      "excluded": "ISR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.38054245548,
+      "rmse": 18.183211122981
+    },
+    {
+      "excluded": "ISR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.566849480526,
+      "rmse": 14.815460851443
+    },
+    {
+      "excluded": "ITA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.569652777778,
+      "rmse": 9.021875151541
+    },
+    {
+      "excluded": "ITA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.654302015212,
+      "rmse": 9.173261532594
+    },
+    {
+      "excluded": "ITA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.466064776464,
+      "rmse": 18.31022656941
+    },
+    {
+      "excluded": "ITA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.525204524352,
+      "rmse": 14.766721529206
+    },
+    {
+      "excluded": "JOR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.468263888889,
+      "rmse": 8.945898074599
+    },
+    {
+      "excluded": "JOR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.625833761243,
+      "rmse": 9.13810881753
+    },
+    {
+      "excluded": "JOR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.637756553592,
+      "rmse": 18.41403259609
+    },
+    {
+      "excluded": "JOR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.668719895589,
+      "rmse": 14.871820665789
+    },
+    {
+      "excluded": "JPN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.606458333333,
+      "rmse": 9.030034491444
+    },
+    {
+      "excluded": "JPN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.702871459656,
+      "rmse": 9.186294432792
+    },
+    {
+      "excluded": "JPN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.729822003123,
+      "rmse": 18.436567505389
+    },
+    {
+      "excluded": "JPN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.702980575648,
+      "rmse": 14.945026960804
+    },
+    {
+      "excluded": "KOR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.582847222222,
+      "rmse": 9.027434766988
+    },
+    {
+      "excluded": "KOR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.683115507275,
+      "rmse": 9.182195231683
+    },
+    {
+      "excluded": "KOR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.520343825319,
+      "rmse": 18.352633027
+    },
+    {
+      "excluded": "KOR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.406835751455,
+      "rmse": 14.617275187741
+    },
+    {
+      "excluded": "LVA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.489791666667,
+      "rmse": 8.975305356922
+    },
+    {
+      "excluded": "LVA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.619339713624,
+      "rmse": 9.154575129561
+    },
+    {
+      "excluded": "LVA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.45480765525,
+      "rmse": 18.28336643356
+    },
+    {
+      "excluded": "LVA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.648406769418,
+      "rmse": 14.905510745543
+    },
+    {
+      "excluded": "MEX",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.558402777778,
+      "rmse": 9.015495341355
+    },
+    {
+      "excluded": "MEX",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.670303999339,
+      "rmse": 9.175165917699
+    },
+    {
+      "excluded": "MEX",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.729460310896,
+      "rmse": 18.435532865441
+    },
+    {
+      "excluded": "MEX",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.815412932392,
+      "rmse": 14.986629492847
+    },
+    {
+      "excluded": "MYS",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.542361111111,
+      "rmse": 9.010910439264
+    },
+    {
+      "excluded": "MYS",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.637341697751,
+      "rmse": 9.164081354364
+    },
+    {
+      "excluded": "MYS",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.689271403323,
+      "rmse": 18.429015672437
+    },
+    {
+      "excluded": "MYS",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.808622081927,
+      "rmse": 14.986289542372
+    },
+    {
+      "excluded": "NLD",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.300208333333,
+      "rmse": 8.725564809799
+    },
+    {
+      "excluded": "NLD",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.674127412037,
+      "rmse": 9.17949269841
+    },
+    {
+      "excluded": "NLD",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.605336298745,
+      "rmse": 18.404051753553
+    },
+    {
+      "excluded": "NLD",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.6431879465,
+      "rmse": 14.91138220056
+    },
+    {
+      "excluded": "NOR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.529375,
+      "rmse": 9.001739530965
+    },
+    {
+      "excluded": "NOR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.572063919974,
+      "rmse": 9.121493138155
+    },
+    {
+      "excluded": "NOR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.701693648585,
+      "rmse": 18.432761944502
+    },
+    {
+      "excluded": "NOR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.718548235167,
+      "rmse": 14.959518409564
+    },
+    {
+      "excluded": "NZL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.418263888889,
+      "rmse": 8.905565246581
+    },
+    {
+      "excluded": "NZL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.476627412037,
+      "rmse": 9.016023710853
+    },
+    {
+      "excluded": "NZL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.117408739175,
+      "rmse": 17.710694511076
+    },
+    {
+      "excluded": "NZL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.263012986302,
+      "rmse": 14.260719218153
+    },
+    {
+      "excluded": "PHL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.53625,
+      "rmse": 8.992344043067
+    },
+    {
+      "excluded": "PHL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.64296526918,
+      "rmse": 9.151182818324
+    },
+    {
+      "excluded": "PHL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.68013265206,
+      "rmse": 18.419966422203
+    },
+    {
+      "excluded": "PHL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.782342118575,
+      "rmse": 14.97274189665
+    },
+    {
+      "excluded": "POL",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.547430555556,
+      "rmse": 9.004632025611
+    },
+    {
+      "excluded": "POL",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.672635348545,
+      "rmse": 9.174776902217
+    },
+    {
+      "excluded": "POL",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.518896609289,
+      "rmse": 18.350301338909
+    },
+    {
+      "excluded": "POL",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.588775769293,
+      "rmse": 14.867150590553
+    },
+    {
+      "excluded": "PRT",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.355763888889,
+      "rmse": 8.844925294892
+    },
+    {
+      "excluded": "PRT",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.652936935847,
+      "rmse": 9.173395192602
+    },
+    {
+      "excluded": "PRT",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.540321533177,
+      "rmse": 18.352358894277
+    },
+    {
+      "excluded": "PRT",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.636032731916,
+      "rmse": 14.882820848088
+    },
+    {
+      "excluded": "ROU",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.557847222222,
+      "rmse": 9.02184821081
+    },
+    {
+      "excluded": "ROU",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.625682967593,
+      "rmse": 9.159659038712
+    },
+    {
+      "excluded": "ROU",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.327680845645,
+      "rmse": 18.109162051684
+    },
+    {
+      "excluded": "ROU",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.414788130125,
+      "rmse": 14.584265759901
+    },
+    {
+      "excluded": "RUS",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.580694444444,
+      "rmse": 9.026680591447
+    },
+    {
+      "excluded": "RUS",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.687138523148,
+      "rmse": 9.183847073544
+    },
+    {
+      "excluded": "RUS",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.724633426491,
+      "rmse": 18.436013049203
+    },
+    {
+      "excluded": "RUS",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.82591045807,
+      "rmse": 14.989291162651
+    },
+    {
+      "excluded": "SGP",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.286319444444,
+      "rmse": 8.684880420401
+    },
+    {
+      "excluded": "SGP",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.429563919974,
+      "rmse": 8.938552995983
+    },
+    {
+      "excluded": "SGP",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.43576637711,
+      "rmse": 18.260464578111
+    },
+    {
+      "excluded": "SGP",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.763519663279,
+      "rmse": 14.964193961569
+    },
+    {
+      "excluded": "SVK",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.550902777778,
+      "rmse": 9.016335214179
+    },
+    {
+      "excluded": "SVK",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.68161021627,
+      "rmse": 9.182223756065
+    },
+    {
+      "excluded": "SVK",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.68245549487,
+      "rmse": 18.427712973203
+    },
+    {
+      "excluded": "SVK",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.723138994613,
+      "rmse": 14.954860051118
+    },
+    {
+      "excluded": "SVN",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.505069444444,
+      "rmse": 8.990125485776
+    },
+    {
+      "excluded": "SVN",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.638180983466,
+      "rmse": 9.163849844867
+    },
+    {
+      "excluded": "SVN",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.626403357913,
+      "rmse": 18.407935277307
+    },
+    {
+      "excluded": "SVN",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.689480462988,
+      "rmse": 14.935500392136
+    },
+    {
+      "excluded": "SWE",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.494652777778,
+      "rmse": 8.991318845605
+    },
+    {
+      "excluded": "SWE",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.435119475529,
+      "rmse": 8.894573149615
+    },
+    {
+      "excluded": "SWE",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.300619874042,
+      "rmse": 18.13566877483
+    },
+    {
+      "excluded": "SWE",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.544091948074,
+      "rmse": 14.763266681592
+    },
+    {
+      "excluded": "THA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.334236111111,
+      "rmse": 8.789134429953
+    },
+    {
+      "excluded": "THA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.447518285053,
+      "rmse": 8.965359691671
+    },
+    {
+      "excluded": "THA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.518881347951,
+      "rmse": 18.355508905363
+    },
+    {
+      "excluded": "THA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.654365887599,
+      "rmse": 14.924757258729
+    },
+    {
+      "excluded": "TUR",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.360625,
+      "rmse": 8.813310364632
+    },
+    {
+      "excluded": "TUR",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.468909356481,
+      "rmse": 8.980796778929
+    },
+    {
+      "excluded": "TUR",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.637507033331,
+      "rmse": 18.417958182388
+    },
+    {
+      "excluded": "TUR",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.638649371815,
+      "rmse": 14.902808204616
+    },
+    {
+      "excluded": "USA",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.566875,
+      "rmse": 9.024630378704
+    },
+    {
+      "excluded": "USA",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.688016300926,
+      "rmse": 9.184053652455
+    },
+    {
+      "excluded": "USA",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.616169464469,
+      "rmse": 18.400221777462
+    },
+    {
+      "excluded": "USA",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.494305233632,
+      "rmse": 14.707306367841
+    },
+    {
+      "excluded": "ZAF",
+      "model": "flat",
+      "n": 144,
+      "mae": 6.604305555556,
+      "rmse": 9.029985311296
+    },
+    {
+      "excluded": "ZAF",
+      "model": "linear",
+      "n": 144,
+      "mae": 5.70977324537,
+      "rmse": 9.186884494991
+    },
+    {
+      "excluded": "ZAF",
+      "model": "logistic",
+      "n": 144,
+      "mae": 12.74835432102,
+      "rmse": 18.437475124006
+    },
+    {
+      "excluded": "ZAF",
+      "model": "forest",
+      "n": 144,
+      "mae": 10.846557700026,
+      "rmse": 14.990519440301
+    }
+  ]
+}
