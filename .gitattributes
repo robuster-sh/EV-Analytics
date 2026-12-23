@@ -1,0 +1,4 @@
+data/* -text
+*.html text eol=lf
+*.py text eol=lf
+results/*.csv text eol=lf
