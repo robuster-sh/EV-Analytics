@@ -1,0 +1,37 @@
+<div class="paper">
+<div class="running"><span>EV Analytics</span><span>Global markets &nbsp; / &nbsp; 2010–2025</span></div>
+<h2>How far can a trend carry an electric car forecast?</h2>
+<p class="lead">A three-year test across 49 markets gives two different winners, depending on the cost assigned to a large miss.</p>
+<p>In 2025, electric cars accounted for 25% of new car sales worldwide. The global figure hides very different paths. China rose from 29% in 2022 to 53% in 2025. Germany started slightly higher at 31%, fell to 20% in 2024 and recovered to 30%. Would the same forecasting rule have worked in both markets?</p>
+<figure><div id="paper1"></div><figcaption>Figure 1. Share of new car sales, including battery electric cars and plug-in hybrids. The world series is the published aggregate. Source [1].</figcaption></figure>
+<h3>What the global totals measure</h3>
+<p>The 2025 sources report about 21.2 million electric cars sold and about 6.97 million public charging points worldwide. Sales are a flow over a year. Charging points are installed infrastructure. Dividing these two totals would not give cars in use per charger.</p>
+<p>Across 2010–2025, 60 countries contribute 759 sales observations and 757 shares. Public charging records cover 42 of these countries. Each total sums only the reported slow, fast and ultra-fast categories. Missing values remain blank. Charger counts are context, excluded from the forecast features because coverage varies. [1–3]</p>
+<h3>From a map to a test</h3>
+<p>The map includes all available markets. The forecast test requires complete shares in 2017–2025, which leaves 49 countries. Scoring gives the same weight to each country-year, so this measures performance for a market in the panel. A sales-weighted forecast would answer a different question.</p>
+<div class="folio"><span>Electric car adoption</span><span>01 / 03</span></div></div>
+<div class="paper">
+<div class="running"><span>EV Analytics</span><span>Design &amp; results</span></div>
+<h2>Freeze the data at 2022</h2>
+<p class="lead">Each model predicts the next three years from the same date. None can use the actual 2023 share to forecast 2024.</p>
+<h3>Four ways to extrapolate</h3>
+<p><b>Carry-forward</b> repeats the 2022 share. <b>Linear regression</b> fits a straight line to the six annual shares from 2017 to 2022 for each country. <b>Logistic growth</b> uses the same observations to fit 100 / (1 + exp(−a − bt)) by least squares, with time measured from 2022. Its nonnegative slope and 100% ceiling make declines difficult to represent.</p>
+<p><b>Random forest</b> pools markets across available historical windows. The latest share and two annual changes predict the change over one, two or three years. Each horizon has a separate forest of 300 trees and a minimum leaf size of four. The 397, 344 and 294 training windows respectively all end their targets by 2022. All predictions stay between 0% and 100%.</p>
+<figure><div id="paper2"></div><figcaption>Table 1. Test errors in percentage points (pp). Each year has 49 observations. Pooled scores use all 147. Bias averages forecast minus observation. Derived from [1].</figcaption></figure>
+<h3>The answer depends on the horizon</h3>
+<p>The forest has the smallest one-year mean absolute error (MAE) at 3.37 pp. Its three-year error rises to 16.51 pp. In China, the forest predicted 62.45% for 2025 and the linear model predicted 36.80%. The observed 53% lies between them. In Indonesia the logistic curve reached 94.08%, well above the observed 15%. A ceiling alone cannot make an extrapolation reliable.</p>
+<div class="note"><b>How stable is the linear advantage?</b> Linear regression beats carry-forward on average absolute error in 36 of 49 markets. Resampling 49 whole markets with replacement 5,000 times yields a 95% percentile interval of −2.48 to +0.82 pp around the estimated gap of −0.88 pp. The interval includes zero.</div>
+<p>These paired draws preserve the three years within a country. They measure sensitivity to the market mix. They do not account for common shocks, refitting uncertainty or changes to the data release.</p>
+<div class="folio"><span>Frozen-origin evaluation</span><span>02 / 03</span></div></div>
+<div class="paper">
+<div class="running"><span>EV Analytics</span><span>Diagnostics &amp; limits</span></div>
+<h2>One market changes the ranking</h2>
+<p>For Iceland in 2024, the linear model predicted 99.82% against an observed 43%. Squaring the 56.82 pp error gives it substantial influence. Carry-forward wins on root mean squared error (RMSE) across the full panel, 8.94 versus 9.09 pp for linear regression.</p>
+<figure><div id="paper3"></div><figcaption>Figure 2. Iceland. The dashed lines connect the last observation to the frozen forecasts. The vertical rule marks the 2022 cutoff.</figcaption></figure>
+<p>With Iceland set aside only for scoring, linear RMSE drops to 7.08 pp versus 8.75 for carry-forward. Removing Germany or Sweden also changes the winner. Linear MAE stays lowest in all 49 leave-one-market-out checks. The full result retains every eligible market.</p>
+<h3>What the adoption groups add</h3>
+<p>Separately, K-means groups 53 complete 2020–2025 trajectories by Euclidean distance using the six shares in percentage points. Four groups of 36, 11, 4 and 2 markets end at mean shares of 11.8%, 36.1%, 61.8% and 79.5%. Norway and Iceland form the smallest group. Their average conceals the 2024 reversal in Iceland.</p>
+<p>Four groups offer detail, while two score higher on silhouette separation (0.680 versus 0.631). These descriptive groups see later data and never enter forecasting. Model comparisons use one origin and the latest historical vintage. A stronger follow-up would repeat the test at several origins using then-available releases. The lab’s separate 2026 scenarios use refits through 2025 and remain unscored.</p>
+<h3>Sources and reproducibility</h3>
+<small>IEA, Global EV Outlook, 2026 chart edition, processed by Our World in Data · [1] <a href="https://ourworldindata.org/grapher/electric-car-sales-share">New car sales share</a> · [2] <a href="https://ourworldindata.org/grapher/electric-car-sales">Electric cars sold</a> · [3] IEA, <a href="https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer">Global EV Data Explorer</a>, public points. Snapshot 17 December 2026. See data/SOURCES.md for version notes. The project includes fitted parameters, predictions and Python code. AI-assisted research prototype.</small>
+<div class="folio"><span>Sensitivity and interpretation</span><span>03 / 03</span></div></div>

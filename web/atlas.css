@@ -1,0 +1,54 @@
+/* The printed paper is kept separate from presentation styles. */
+@media screen {
+ body{background:#f2f6f5;font-family:"Inter","Segoe UI Variable Text","Segoe UI",Arial,sans-serif}
+ header{border-color:#d1dfdb}
+ nav button{font-size:14px}
+ h2{letter-spacing:-.04em}
+ .wrap .title{margin:23px 0 18px}
+ .metrics{background:linear-gradient(110deg,#092d2d,#10524a 80%,#0a4540);padding:0}
+ .metrics>div:first-child{padding:18px 24px;background:linear-gradient(135deg,#ffffff09,transparent);position:relative}
+ .metricChoice{padding:17px 23px 16px;min-width:0;border-left:1px solid #ffffff25;border-radius:0;display:grid;align-content:center;justify-items:start;position:relative;text-align:left;color:white;line-height:1.5}
+ .metricChoice[aria-pressed=true]{background:#ffffff0c;box-shadow:inset 0 -3px #a8e784}
+ .metricChoice:hover{background:#ffffff1c}
+ .metricChoice span,.metricChoice small{font-weight:400}
+ .metricChoice small{color:#c2f294}
+ .metricChoice:focus-visible{outline-offset:-4px}
+ .history{position:absolute;width:34%;max-width:114px;right:7%;bottom:23%;pointer-events:none}
+ .mapcols article,.lower, #groups article,#lab article{box-shadow:0 4px 16px #092e2a04}
+ #map{margin:12px 0;border-radius:10px;background:radial-gradient(ellipse at center,#fff,#f6faf9);overflow:hidden}
+ #map svg{width:100%;display:block}
+ #map svg path{vector-effect:non-scaling-stroke;stroke-width:.65}
+ #map svg .selected{stroke-width:2.1;stroke:#222e4d}
+ #map svg [data-id]:hover{stroke:#41276c;stroke-width:1.9;filter:brightness(1.07)}
+ #map svg[data-zoom=globe] path:not([data-id]){fill:#e1e8e7}
+ .mapFilters{display:flex;align-items:center;gap:8px}
+ #trend svg [data-year]{cursor:pointer}
+ #trend svg [data-year]:hover{fill:#1156490b}
+ .key i{border-radius:2px;width:18px}
+ .key{gap:4px 12px}
+ .slider #play{border-radius:50%;background:#103f39;color:#c8f58d}
+ .pathGrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));max-height:478px;overflow-y:auto;padding:3px}
+ .smallPath{border:1px solid #dae6e1;display:grid;gap:5px;text-align:left;padding:12px}
+ .smallPath>span{display:flex;align-items:center;justify-content:space-between;gap:6px}
+ .smallPath svg{width:100%;max-height:134px}
+ .smallPath .pathYears{font-size:11px;color:#607978;font-weight:400}
+ #spread{scroll-margin:16px}
+ .hint{font-size:13px}
+ #ranking .bar{height:10px;border-radius:12px}
+ #ranking .bar i{background:linear-gradient(90deg,#158b7d,#4ebb94);border-radius:12px}
+}
+@media screen and (max-width:1110px){.metricChoice{padding:15px 16px}.history{width:29%}.mapFilters{gap:4px}.mapFilters select{font-size:12px;padding:7px}}
+@media screen and (max-width:880px){nav button{font-size:13px}.history{width:30%;bottom:10%;right:8%}.metrics strong{font-size:24px}.metrics>div:first-child{padding:14px}.metricChoice{padding:14px}.pathGrid{grid-template-columns:repeat(3,1fr)}}
+@media screen and (max-width:600px){
+ nav button{font-size:11.5px}.mapFilters{width:100%}.mapFilters select{width:48%;font-size:12px}
+ .pathGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.smallPath>span{font-size:12px;flex-wrap:wrap}
+ .metrics{gap:0}.metrics>div:first-child,.metricChoice{padding:12px}
+ .metricChoice:nth-child(3){border-left:0}.metricChoice:nth-child(n+3){border-top:1px solid #ffffff25}
+ .metricChoice .history{width:24%;bottom:16%}.metricChoice small{font-size:11px}
+ .pathGrid{gap:6px}.smallPath{padding:8px}
+}
+@media screen and (max-width:380px){.metricChoice .history{display:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+ .bar i,#centers svg{animation:appear .32s ease-out}
+ @keyframes appear {from{opacity:.45}to{opacity:1}}
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 36 36%22%3E%3Crect width=%2236%22 height=%2236%22 rx=%229%22 fill=%22%23113a32%22/%3E%3Cpath d=%22M8 25L15 11H20L13 25ZM17 25L24 11H29L22 25Z%22 fill=%22%23b9ed86%22/%3E%3C/svg%3E"><meta name="description" content="Visualize electric car sales, charging infrastructure and forecast errors across markets. Compare four models trained through 2022."><title>EV Analytics · Electric car adoption</title><style>@@CSS@@</style></head><body>
+<header><div class="wrap">
+<h1><svg width="35" height="35" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#123d38"/><path d="M8 26 15 13h5l-7 13zM17 26l7-13h6l-7 13z" fill="#b7ed76"/></svg> EV Analytics</h1>
+<nav aria-label="Study sections"><button data-tab="atlas">Market atlas</button><button data-tab="groups">Adoption paths</button><button data-tab="lab">Forecast lab</button><button data-tab="report">Research paper</button></nav>
+<button class="outline" id="reset">Reset view</button></div></header>
+<main class="wrap">
+<section id="atlas">
+<div class="title"><div><h2>Electric car adoption</h2><p>Battery electric and plug-in hybrid cars · 2010–2025</p></div><div class="tools"><label>Market <select id="market"></select></label><label>Compare with <select id="peer"></select></label></div></div>
+<div id="metrics" class="metrics"></div>
+<div class="cols mapcols">
+<article><div class="row"><h3 id="maptitle">Sales share</h3><div class="mapFilters"><select id="region" aria-label="Map zoom"><option value="globe">World map</option><option value="europe">Europe</option><option value="asia">Asia</option><option value="north">North America</option><option value="south">South America</option><option value="oceania">Oceania</option></select><select id="metric" aria-label="Map and chart metric"><option value="share">Sales share</option><option value="sales">Cars sold</option><option value="points">Public charging points</option></select></div></div>
+<div id="map"></div><div id="key" class="key"></div>
+<div class="slider"><button id="play" aria-label="Play timeline">▶</button><span>2010</span><input id="year" aria-label="Observation year" type="range" min="2010" max="2025" value="2025"><strong id="yearlabel" aria-live="polite">2025</strong></div>
+<p class="hint" id="coverage"></p></article>
+<article><div class="row"><h3 id="trendtitle">Market trends</h3><button data-export="history" class="linky">CSV ↓</button></div>
+<div id="trend"></div><div id="comparison"></div></article></div>
+<article class="lower"><div class="row"><h3 id="ranktitle">Markets</h3><button data-export="rank" class="linky">CSV ↓</button></div><div id="ranking"></div></article>
+<p class="hint">Select a market on the map, or select a year on the chart. Zoom changes the map only. Rankings cover all markets with data. Totals for the world come from the source. Made with Natural Earth · Equal Earth projection · Enlarged markers for Singapore and Seychelles.</p>
+</section>
+<section hidden id="groups"><div class="title"><div><h2>Four paths to adoption</h2><p>53 markets with a complete 2020–2025 record · K-means on six annual sales shares</p></div><button data-export="clusters" class="outline">Download groups ↓</button></div>
+<div class="cols"><article><h3>Mean share of new cars sold</h3><div id="centers"></div><p class="hint">Each country counts once. The larger groups contain more markets, not necessarily more vehicles.</p></article>
+<article><h3>Select a group to explore</h3><div id="groupcards"></div><div id="members"></div></article></div>
+<article class="lower" id="spread"></article>
+<div class="cols lower"><article><h3>How many clusters?</h3><div id="sensitivity"></div></article><article><h3>What can the groups tell us?</h3><p>Four groups show differences in both starting level and growth. A two-group split gives stronger separation on the silhouette score. There is no unique set of stages.</p><p>Each market is a point in six dimensions. K-means minimizes squared distance to group centers. Raw percentages give more weight to large differences in adoption levels.</p><p>All six years enter the grouping. To keep 2023–2025 hidden during forecasting, none of these labels enter the models.</p></article></div>
+</section>
+<section hidden id="lab"><div class="title"><div><h2>Which forecast held up?</h2><p>Train through 2022 · Test on 2023–2025 · 49 markets</p></div><div class="tools"><label>Market <select id="experiment"></select></label><button data-export="predictions" class="outline">Market CSV ↓</button></div></div>
+<div class="cols"><article><div class="row"><h3 id="trialname"></h3><select id="method" aria-label="Model to inspect"></select></div><div id="testplot"></div><div id="trial"></div></article>
+<article><div class="row"><h3>Test scores</h3><select id="scope" aria-label="Test population"><option value="all">All test years</option><option>2023</option><option>2024</option><option>2025</option><option value="active">Selected market</option><option value="omit">Omit selected market</option></select></div><div id="scoreboard"></div></article></div>
+<div class="cols lower"><article><h3 id="nextlabel"></h3><div id="next"></div><p class="hint">Fresh fits through 2025. The spread shows model disagreement. It is not a confidence interval. No 2026 value enters a test score.</p></article>
+<article><h3>Try changing the loss function</h3><p>Mean absolute error (MAE) counts each missed point equally. Root mean squared error (RMSE) places more weight on large misses.</p><p>Choose Iceland, then omit it from the scorecard. The RMSE winner changes. The models stay frozen so you can isolate the effect of those three observations.</p><button id="iceland" class="outline">Inspect Iceland’s influence →</button></article></div><article class="lower"><div id="residualviz"></div></article></section>
+<section hidden id="report"><div class="title noprint"><h2>Research paper</h2><button class="outline" onclick="window.print()">Print / Save PDF</button></div>@@REPORT@@</section></main>
+<footer class="wrap"><div>EV Analytics &nbsp; / &nbsp; Statistical modelling study</div><div><a href="https://ourworldindata.org/grapher/electric-car-sales-share" target="_blank" rel="noopener">OWID · IEA</a> &nbsp; / &nbsp; <a href="https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer" target="_blank" rel="noopener">IEA Explorer</a> &nbsp; / &nbsp; 2026 edition</div></footer>
+<div id="tip" role="status" hidden></div>
+<script type="application/json" id="snapshot">@@DATA@@</script><script>@@SCRIPT@@</script></body></html>

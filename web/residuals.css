@@ -1,0 +1,60 @@
+#residualviz{container:evr / inline-size;--evr-space:clamp(16px,2vw,32px);font-variant-numeric:tabular-nums}
+#residualviz .evr-toolbar,#residualviz .evr-key,#residualviz .evr-inspect,#residualviz .evr-key>div,#residualviz .evr-controls,#residualviz .evr-inspect>div{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+#residualviz .evr-toolbar,#residualviz .evr-inspect{justify-content:space-between}
+#residualviz .evr-toolbar>div:first-child{flex:1 1 440px}
+#residualviz .evr-toolbar p{margin:6px 0 0}
+#residualviz .evr-controls select{width:167px}
+#residualviz .evr-key{font-size:13px;color:var(--quiet);padding:16px 0}
+#residualviz .evr-key>div{gap:9px;font-size:12px}
+#residualviz .evr-key strong:first-child{color:#245986}
+#residualviz .evr-key strong:last-child{color:#9b431c}
+#residualviz .evr-scale{display:flex;gap:2px;border-radius:4px;overflow:hidden}
+#residualviz .evr-scale i{width:18px;height:12px}
+#residualviz [data-evr-tone="-3"]{background:#235785;color:#fff}
+#residualviz [data-evr-tone="-2"]{background:#9bc5e6;color:#123352}
+#residualviz [data-evr-tone="-1"]{background:#d9eaf7;color:#183f61}
+#residualviz [data-evr-tone="0"]{background:#f0f3f1;color:#364d4c}
+#residualviz [data-evr-tone="1"]{background:#ffe8cf;color:#773814}
+#residualviz [data-evr-tone="2"]{background:#f4b17b;color:#5d290e}
+#residualviz [data-evr-tone="3"]{background:#a9451d;color:#fff}
+#residualviz .evr-inspect{background:var(--tint);border-radius:9px;padding:6px 8px 6px 14px;font-size:14px;gap:2px 8px}
+#residualviz .evr-inspect>div{gap:0 14px}
+#residualviz .evr-inspect span{color:#3c615a;font-size:13px}
+#evr-jump{color:var(--accent);font-size:13px}
+#evr-jump:hover{background:#d2eae1}
+#residualviz .evr-head,#evr-rows{display:grid;gap:2px var(--evr-space);grid-template-columns:repeat(3,minmax(0,1fr))}
+#evr-rows{grid-template-rows:repeat(17,auto);grid-auto-flow:column}
+#residualviz .evr-grid{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,18%);gap:2px;align-items:stretch}
+#residualviz .evr-head{position:sticky;top:0;background:#fff;z-index:1;font-size:12px;font-weight:600;color:var(--quiet);padding:11px 0 6px}
+#residualviz .evr-grid span{display:flex;align-items:center;justify-content:center}
+#residualviz .evr-grid span:first-child{justify-content:flex-start;text-align:left;padding:3px 6px}
+#residualviz .evr-market{padding:0;width:100%;min-height:29px;font-size:13px;line-height:1.2;border-radius:5px;scroll-margin-block:42px 4px}
+#residualviz .evr-market span{border-radius:3px}
+#residualviz .evr-market [data-tip]{font-size:12.5px;font-weight:500}
+#residualviz .evr-market [data-tip]:hover,#residualviz .evr-market .evr-inspected{box-shadow:inset 0 0 0 2px currentColor}
+#residualviz .evr-market[aria-pressed="true"] span:first-child{color:white;background:#123c37}
+#residualviz .evr-market[aria-pressed="true"] span:first-child:before{content:"";background:var(--lime);width:6px;height:6px;border-radius:50%;flex:none;margin-right:6px}
+#residualviz .evr-market:focus-visible{outline:2px solid var(--accent);outline-offset:-1px;box-shadow:0 0 0 2px white}
+#residualviz .evr-market:focus-visible span:first-child{text-decoration:underline}
+@container evr (max-width:1010px){
+ #residualviz .evr-head,#evr-rows{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #evr-rows{grid-template-rows:repeat(25,auto)}
+ #residualviz .evr-head>div:nth-child(3){display:none}
+ #residualviz .evr-window{overflow:auto;max-height:min(70vh,630px)}
+ #residualviz .evr-market{min-height:34px}
+}
+@container evr (max-width:680px){
+ #residualviz .evr-head,#evr-rows{grid-template-columns:minmax(0,1fr)}
+ #evr-rows{grid-template-rows:auto;grid-auto-flow:row}
+ #residualviz .evr-head>div:nth-child(2){display:none}
+ #residualviz .evr-controls{width:100%;flex-wrap:nowrap;gap:8px;margin-top:4px}
+ #residualviz .evr-controls label{flex:1;min-width:0}
+ #residualviz .evr-controls select{width:100%;padding:9px 5px;font-size:12px}
+ #residualviz .evr-key{padding:11px 0;gap:3px}
+ #residualviz .evr-grid{grid-template-columns:minmax(0,1fr) repeat(3,19%)}
+ #residualviz .evr-inspect{padding:8px 10px}
+ #residualviz .evr-inspect>div{flex:1;min-width:130px}
+ #evr-jump{padding:7px 2px;font-size:12px}
+ #residualviz .evr-market{min-height:38px;font-size:12px}
+ #residualviz .evr-market [data-tip]{font-size:12px}
+}
